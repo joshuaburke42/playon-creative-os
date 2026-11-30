@@ -52,7 +52,7 @@ Free, so not in the budget: editing (CapCut or DaVinci Resolve), compositing (Ph
 
 | Decision | Needed for | Notes |
 | --- | --- | --- |
-| Swing trainer design | Stage 2 | Owner runs the three directions (T1 Tonal, T2 One spark, T3 Racket grip) in `truth/swing-trainer-design.md` and picks one. Replaces the Prime Kit standard views, which are no longer needed |
+| Swing trainer design | Stage 2 | Round 1 (T1 to T3) not chosen. Owner runs round 2, the handle on its own (H1 Black overgrip, H2 Stone overgrip, H3 Moulded graphite), in `truth/swing-trainer-design.md` and picks one. Checked against `truth/competitors.md`. Replaces the Prime Kit standard views, which are no longer needed |
 | Fence clips allowed at clubs | Hero shot, FAQ, safety text | [CONFIRM CLUBS ALLOW FENCE CLIPS]. Until answered, the trainer on the fence is shown as a concept only |
 | What comes with the trainer alone | Swing trainer images | [CONFIRM WHAT ELSE COMES WITH THE TRAINER ALONE: ROUTINE CARD, POUCH]. Website copy DECISION 11 |
 | Refill contents and ordering | Refill images | [CONFIRM CONTENTS]. [CONFIRM HOW THE REFILL IS ORDERED]. Website copy DECISION 9 |
