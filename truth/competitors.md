@@ -37,3 +37,9 @@ This page records what was seen on public pages, on the date shown. It is not a 
 ### What this means for words
 
 The Force Grip lists padel, so no PLAYON asset may say or imply "the first", "the only", "nobody else" or "unique" about the swing trainer. Say what it is and what you do with it. The hypothesis in `campaigns/court-ready-launch/brief.md` angle A is an internal test idea, not copy.
+
+**Their three-panel headline (added 30 November 2026, from a screenshot the owner shared).** Their site shows the product in three panels headed "Clip it", "Grip it" and "Swing it", each a single image of the product clipped to a net, held in two hands, and swung on court. Showing a product in use is a normal way to explain it, and we do it too. But:
+
+- Do not use "Clip it", "Grip it", "Swing it" or any three-verb set built the same way, and do not lay out a three-panel set headed with verbs.
+- The draft supers for angle A in `campaigns/court-ready-launch/brief.md` ("Clip on. Swing. First point ready.") are too close to theirs. They must not go on an asset as written. New supers need the owner's sign-off in `docs/DECISIONS.md`, as all campaign words already do.
+- Our design shots are named fence, hand and courtside, not after their verbs.

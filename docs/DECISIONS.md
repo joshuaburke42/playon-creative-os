@@ -6,7 +6,8 @@ Newest at the top of each table. Status is one of: **Confirmed** (owner said yes
 
 | Date | Decision | Detail |
 | --- | --- | --- |
-| 30 Nov 2026 | Pilot product | **The swing trainer on its own, product shots first, no people.** It is the hero and the hardest item to get right. The hero shot (a player mid-bandeja with the trainer on the fence) waits on two things: whether clubs allow fence clips, and correct padel technique, which AI often gets wrong |
+| 30 Nov 2026 | Design the trainer in context | Round 2 handles (H1 to H3) not chosen: they read as padel grips but were dull, with no context and no identity. From round 3 the trainer is designed **on a padel court, with hands and forearms but no faces and no full strokes**, and no racket for comparison. Three signature details are tested (S1 Ember collar, S2 Sculpted throat, S3 The colour is the line). Amends the pilot product row below. See `truth/swing-trainer-design.md` |
+| 30 Nov 2026 | Pilot product | **The swing trainer on its own, product shots first, no people** (amended above: hands allowed from round 3). It is the hero and the hardest item to get right. The hero shot (a player mid-bandeja with the trainer on the fence) waits on two things: whether clubs allow fence clips, and correct padel technique, which AI often gets wrong |
 | 30 Nov 2026 | What carries over from the Prime Kit D3 design | Keep the **graphite mini loop** (`#5C5C5C` target) and the **white matte routine card**. Drop the stone twill pouch and its ember toggle, because the new case is matte black. Drop the long band, which is no longer in the range |
 | 30 Nov 2026 | Logo rule per item | Replace the single "wordmark centred on each item" rule with one rule per item: one small P mark on the case cover, the logo woven into the mini loop, a large clean monochrome wordmark on the towel, trainer handle [TO DESIGN]. Always placed in post from `truth/logos`, never generated |
 | 30 Nov 2026 | Words on assets | Website copy version 3 (`../playon-theme/docs/website-copy.md`) counts as approved copy. The hooks and supers in `campaigns/court-ready-launch/brief.md` are **not** approved until each is signed off here. Check "Still playing in 2045" in particular, as it may read as being about age |
@@ -52,7 +53,7 @@ Free, so not in the budget: editing (CapCut or DaVinci Resolve), compositing (Ph
 
 | Decision | Needed for | Notes |
 | --- | --- | --- |
-| Swing trainer design | Stage 2 | Round 1 (T1 to T3) not chosen. Owner runs round 2, the handle on its own (H1 Black overgrip, H2 Stone overgrip, H3 Moulded graphite), in `truth/swing-trainer-design.md` and picks one. Checked against `truth/competitors.md`. Replaces the Prime Kit standard views, which are no longer needed |
+| Swing trainer design | Stage 2 | Rounds 1 and 2 not chosen. Owner runs round 3, the trainer in context (S1, S2, S3, three shots each), in `truth/swing-trainer-design.md` and picks one. Checked against `truth/competitors.md`. Replaces the Prime Kit standard views, which are no longer needed |
 | Fence clips allowed at clubs | Hero shot, FAQ, safety text | [CONFIRM CLUBS ALLOW FENCE CLIPS]. Until answered, the trainer on the fence is shown as a concept only |
 | What comes with the trainer alone | Swing trainer images | [CONFIRM WHAT ELSE COMES WITH THE TRAINER ALONE: ROUTINE CARD, POUCH]. Website copy DECISION 11 |
 | Refill contents and ordering | Refill images | [CONFIRM CONTENTS]. [CONFIRM HOW THE REFILL IS ORDERED]. Website copy DECISION 9 |
