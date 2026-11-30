@@ -116,14 +116,101 @@ Output: 1:1, high resolution, photorealistic materials.
 No text, letters, numbers, logos, QR codes or labels anywhere. No other objects.
 ```
 
-## After the owner picks a direction
+## Round 1 result (30 November 2026)
 
-1. Make the standard views of the chosen design, using the chosen image as the reference: each item on its own (front, three-quarter), a material close-up of the mini-loop, the pouch closed, and the kit beside a padel racket for scale.
-2. Owner approves the set. It is saved to `media/approved/references/prime-kit/` and frozen as `prime-kit-concept-v001`.
-3. `truth/products.json` is updated with the chosen colours and materials, status `proposed` (a design choice, not a confirmed product fact).
+Six images made in ChatGPT Images 2.6, logged in `log/assets.csv` as `PKD-D1-a` to `PKD-D3-b`. **The owner chose D3.** Master image: `PKD-D3-a` (`media/raw/prime-kit-design/playon_pk-design_D3_a.png`).
 
-## Results
+**Logo rule:** the wordmark sits centred horizontally and vertically on each item: white on the graphite mini-loop, black on the pouch body, black on the card. See `media/working/prime-kit-design/playon_pk-design_D3_a_logo-test_v003.png`. Logos are always placed afterwards from `truth/logos`, never generated.
 
-| Asset ID | Tool and model | Direction | File | Notes | Status |
-| --- | --- | --- | --- | --- | --- |
-| | | | | | |
+Fixes for round 2: make the long band read as a long 2 m loop (it looked short); keep one cord with one toggle on the pouch.
+
+## Round 2: standard views of D3
+
+These seven views, once approved, are frozen as `prime-kit-concept-v001` and attached to every later image that shows the Prime Kit.
+
+### How to run it in ChatGPT
+
+1. Open **one new chat** for all seven views, so ChatGPT keeps the design in mind.
+2. First message: attach `playon_pk-design_D3_a.png` (the clean master, without logos) and paste:
+
+   ```text
+   This image is the approved design for a product kit. In this chat I will ask
+   for several product photographs of it. Every time, match this design exactly:
+   the same colours, materials, weave, cord, single orange toggle and proportions.
+   Never add text, letters, logos or labels. Reply "Ready" and wait.
+   ```
+
+3. Then send each view prompt below, one at a time. Download each result at full size.
+4. Only regenerate a view if it is clearly wrong (wrong item, wrong colour, extra objects). At most two tries per view.
+5. Save as `playon_pk-views_V1.png` to `V7` in `media/raw/prime-kit-views/` (Claude creates the folder), and tell Claude. Claude reviews them, places the centred logos and brings the set for approval.
+
+Same quality setting as round 1.
+
+### V1: hero (main shop image)
+
+```text
+View 1. A premium three-quarter studio product photograph of the whole kit,
+camera at about 45 degrees. The pouch stands upright, slightly open, with the
+graphite mini-loop and the coiled long band resting in front of it and the white
+card leaning against it. Seamless matte warm off-white background (#F4F2EE).
+Soft directional daylight from the left, gentle natural shadows. Calm, restrained,
+generous space around the group. 1:1. No text, logos or labels.
+```
+
+### V2: mini-loop, flat
+
+```text
+View 2. The graphite fabric mini-loop on its own, lying flat, shot from directly
+overhead, centred, filling about two thirds of the frame width. Same background
+and light. Show the woven texture and the edges clearly. 1:1. No text or logos.
+```
+
+### V3: mini-loop, standing loop
+
+```text
+View 3. The graphite fabric mini-loop on its own, standing on its edge as an open
+loop, three-quarter view at table height, so its width, thickness and loop shape
+are clear. Same background and light. 1:1. No text or logos.
+```
+
+### V4: mini-loop, material close-up
+
+```text
+View 4. A close-up macro photograph of the graphite mini-loop's woven fabric and
+its finished edge, filling the frame, raking side light to show the weave and the
+fine grip texture. 1:1. No text or logos.
+```
+
+### V5: long band
+
+```text
+View 5. The graphite latex long-loop band on its own, shot from directly overhead,
+laid out in two long, loose, relaxed loops so it clearly reads as one continuous
+band about 2 metres long and 1.5 cm wide. Matte finish. Same background and light.
+1:1. No text or logos.
+```
+
+### V6: pouch, closed
+
+```text
+View 6. The stone cotton twill pouch on its own, closed and drawn tight, standing
+upright, front view at table height. One stone cord with the single burnt orange
+toggle clearly visible. The front panel is smooth and plain, with clear space in
+the centre. Same background and light. 1:1. No text or logos.
+```
+
+### V7: scale
+
+```text
+View 7. The whole kit laid out flat as in the approved design, shot from directly
+overhead, beside a plain unbranded padel racket (solid face with holes, no
+strings, no text) for scale. Same background and light. 1:1. No text or logos.
+```
+
+### After round 2
+
+1. Claude places the logo, centred, on every view where the item faces the camera (V1, V2, V3, V6, V7), from the real file.
+2. The owner approves the set. Clean and logo versions are saved to `media/approved/references/prime-kit/` and frozen as `prime-kit-concept-v001`.
+3. `truth/products.json` design status stays `proposed`: a design choice, not a confirmed product fact.
+
+Full results are in `log/assets.csv`.

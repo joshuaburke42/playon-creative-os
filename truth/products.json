@@ -108,8 +108,20 @@
       },
       "care": "Wipe clean. Keep out of direct sun. Check bands before each use and replace if nicked or worn.",
       "references": {
-        "status": "none",
-        "note": "Route A: the look is designed with AI in truth/prime-kit-design.md and frozen as prime-kit-concept-v001. Concept status until real samples match."
+        "status": "master chosen, standard views to make",
+        "note": "Master PKD-D3-a (media/raw/prime-kit-design/playon_pk-design_D3_a.png). Freeze as prime-kit-concept-v001 once the owner approves the standard views."
+      },
+      "design": {
+        "version": "prime-kit-concept-v001 (in progress)",
+        "status": "proposed",
+        "note": "A design choice by the owner, 30 Nov 2026, not a confirmed product fact. Master image PKD-D3-a.",
+        "colours": {
+          "mini-loop": "graphite (#5C5C5C target)",
+          "long-loop": "graphite (#5C5C5C target)",
+          "pouch": "stone cotton twill (#E4E1DB target), stone cord, one kit ember (#D9552F) cord toggle",
+          "routine-card": "white, matte"
+        },
+        "logo": "Wordmark centred horizontally and vertically on each item: white on the graphite mini-loop, black on the pouch body and on the card. Placed in post from truth/logos, never generated."
       }
     },
     {

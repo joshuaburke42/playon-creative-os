@@ -6,6 +6,7 @@ Newest at the top of each table. Status is one of: **Confirmed** (owner said yes
 
 | Date | Decision | Detail |
 | --- | --- | --- |
+| 30 Nov 2026 | Prime Kit design | **D3, graphite with a spark.** Graphite mini-loop and long band, stone cotton twill pouch with one kit ember toggle, white card. Master image `PKD-D3-a`. Logo rule: the wordmark sits **centred horizontally and vertically** on each item (band, pouch body, card), white on graphite, black on stone and white. Logo test `PKD-D3-a-logo-v003` |
 | 30 Nov 2026 | Image tool | **ChatGPT Images 2.6** on the owner's existing personal ChatGPT Plus. No extra spend. No two-tool bake-off for now: Google AI Pro (Nano Banana and Veo) is added for one month only if ChatGPT cannot pass the scorecard on product or face consistency. Video tool chosen when the pilot reaches motion tests (Veo or Kling). Comparison in `docs/TOOLS.md` |
 | 30 Nov 2026 | Product references: route A | The Prime Kit's look is **designed with AI** in Creative OS. The owner chooses from concept options; the chosen design is frozen as the reference every product image copies. All product imagery is labelled as a concept until real samples match it. The approved design becomes the brief for suppliers. No suppliers or samples needed for the pilot |
 | 30 Nov 2026 | Supplier shortlist parked | `truth/suppliers.md` is kept for the stock decision, not used for the pilot. Stand-in samples dropped |
@@ -44,13 +45,12 @@ Free, so not in the budget: editing (CapCut or DaVinci Resolve), compositing (Ph
 | --- | --- |
 | Pilot campaign concepts | Three: The moment before, Your kit your routine, After the last point. See `campaigns/long-game-01/brief.md` |
 | First athlete | ATH-01, padel player. One pack only until the pilot passes |
-| Prime Kit design direction | Monochrome: black or graphite bands, stone pouch, white card, logo small and tonal. Options to choose from in `truth/prime-kit-design.md` |
 
 ## Open
 
 | Decision | Needed for | Notes |
 | --- | --- | --- |
-| Prime Kit design | Stage 2, first job | Owner picks one of the concept options, then it is frozen |
+| Prime Kit standard views | Stage 2 | Owner runs the view prompts in `truth/prime-kit-design.md`, then approves the set to freeze `prime-kit-concept-v001` |
 | Moodboard review | Stage 2 | 12 links in `truth/moodboard.md` to mark Yes, No or Part |
 | Image and video tools for the bake-off | Stage 2 | Candidates in `docs/BUILD-BRIEF.md` section 3. Re-check features, prices and commercial terms at the time |
 | Tagline lockup "BUILT TO PLAY LONGER" | Before any use | Not in the copy; close to a performance claim |
