@@ -17,9 +17,10 @@
       "graphite": "#5C5C5C"
     },
     "test_accents": {
-      "ember": "#F04E23",
-      "burnt_orange": "#D9552F"
+      "theme_ember": "#F04E23",
+      "kit_ember": "#D9552F"
     },
+    "note": "The Logo Kit's ember files measure #D9552F. The theme's Ember setting is #F04E23.",
     "accent_rule": "Social and video only. Both accents are tested against each other as a single variable. Not used on the website except the existing sale badge setting."
   },
   "type": {
@@ -29,7 +30,8 @@
     "licence": "Inter is open source (SIL Open Font Licence), usable in ads"
   },
   "logo": {
-    "source": "Owner's PLAYON Logo Kit (zip, PNG only). Not on this laptop yet.",
+    "source": "Owner's PLAYON Logo Kit, PNG only, in truth/logos/. See truth/logos/README.md.",
+    "tagline_lockup": "Reads 'BUILT TO PLAY LONGER'. Not approved: not in the copy and close to a performance claim.",
     "approved_marks": ["wordmark", "single P"],
     "open_question": "Owner said 'main logo'; read as the plain wordmark, not the lockups. Not yet confirmed.",
     "rule": "Placed in post from the real file. Never typed in a font or generated."

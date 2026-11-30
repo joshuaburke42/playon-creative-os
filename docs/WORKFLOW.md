@@ -68,6 +68,22 @@ Only the owner approves. Write the date and "owner" in the log and set status `o
 
 After a test runs, export the platform results as CSV into `campaigns/<campaign>/results/` (no customer emails or names). Claude Code writes `campaigns/<campaign>/learnings.md`: what won (the concept, not just one asset), what was weak, what is uncertain because the numbers are small, and the next test.
 
-## 9. When a reference changes
+## 9. Recipes by asset type
+
+Who does what: **C** = Claude Code, **O** = owner, **T** = the AI tool.
+
+| Asset | Made from | Steps | Ends up |
+| --- | --- | --- | --- |
+| Athlete pack (once per athlete) | Profile in `truth/athletes/` | C writes casting prompts. O runs T: portrait candidates. O picks one face. T makes the other views using that face as reference. C checks consistency. O approves. Pack frozen as v001 | `media/approved/references/ATH-xx/` |
+| Environment pack (once per place) | Description in `truth/environments/` | Same as the athlete pack | `media/approved/references/ENV-xx/` |
+| Product packshot | Samples, or supplier photos with permission | With samples: O photographs on a stone sweep with phone and tripod; C writes the shot list and checks colour and contents. Without: T makes concept views from the supplier photos, labelled concept | Reference set plus ecommerce views |
+| Lifestyle still | Job file with athlete, place and product references | C writes the job. O runs T (2 or 3 candidates). C and O score. Repairs (hands, product) by edit, or by placing the real product photo in. O approves the clean master | Text-free master in `media/approved/` |
+| Social static ad | Approved master | Crop to 4:5 and 9:16 with safe zones. Add approved words in Inter, logo PNG, CTA, disclosure, accent variant. C checks claims and contrast. O approves | `media/exports/paid-social/` or `organic/` |
+| Short video clip | Approved still | C writes motion instructions. O runs image-to-video in T, 3 to 6 seconds. Check frame by frame for drift. O approves | Clip in `media/approved/` |
+| Film or reel | Approved clips | O edits in CapCut or Resolve from C's edit plan. Captions, licensed music, end card with logo and CTA. One version per placement | `media/exports/` |
+| Website image | Approved master | Crop for desktop and phone slot, about 2400 px wide, WebP. C writes alt text. O uploads in the theme editor | Shopify Files and the theme slot |
+| Learning | Platform results CSV | C writes `learnings.md`. O decides the next brief | Next campaign brief |
+
+## 10. When a reference changes
 
 If a product reference or fact changes (for example the real sample differs from the concept), every approved asset that used it is marked for re-review in the log before it is used again.

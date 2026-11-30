@@ -30,4 +30,12 @@ PLAYON's internal system for making consistent, premium creative: product photos
 
 ## Backup and restore
 
-`media/` is not in git, so it needs its own backup to the owner's personal cloud storage ([BACKUP LOCATION]). To restore on a new laptop: clone this repository, then copy the backed-up `media/` folder back into it. The logs record each file's name, so a missing file is easy to spot.
+`media/` is not in git, so it has its own backup in the owner's **personal** OneDrive: `OneDrive\PLAYON\Creative OS media\`. OneDrive syncs that folder to the cloud. The original Logo Kit zip is in `originals\` there.
+
+**Back up** (run in PowerShell after each working session; it copies new and changed files and never deletes anything from the backup):
+
+```powershell
+robocopy "$HOME\dev\playon-creative-os\media" "$HOME\OneDrive\PLAYON\Creative OS media\media" /E /XO /R:1 /W:1
+```
+
+**Restore on a new laptop:** clone this repository, then copy `OneDrive\PLAYON\Creative OS media\media` back into the project as `media`. The logs record each file's name, so a missing file is easy to spot.

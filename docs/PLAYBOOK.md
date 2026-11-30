@@ -28,8 +28,10 @@ Two accents are approved for testing in social and video only. Neither is used o
 
 | Accent | Hex | Note |
 | --- | --- | --- |
-| Ember | `#F04E23` | Brighter, more energetic |
-| Burnt orange | `#D9552F` | Softer, warmer; also the site's hero placeholder colour |
+| Ember (theme) | `#F04E23` | Brighter, more energetic. The theme's reserved social colour |
+| Kit ember | `#D9552F` | Softer, warmer. The "ember" used in the Logo Kit files, and the site's hero placeholder colour |
+
+The ember logo files are in kit ember (`#D9552F`). When testing the theme Ember, use a white or black logo on it, never the kit ember logo, so two oranges never sit together.
 
 **How we test them:** the accent is one variable. Compare the same image, the same words and the same audience with only the accent changed, so the result means something. Accent use is small: an end card, a thin rule, a CTA pill, a single word. Never a full-colour wash over a photo. Check contrast: white text on either accent at small sizes is close to the 4.5 to 1 limit, so use black text on the accent or keep white text large.
 

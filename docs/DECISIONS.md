@@ -6,35 +6,53 @@ Newest at the top of each table. Status is one of: **Confirmed** (owner said yes
 
 | Date | Decision | Detail |
 | --- | --- | --- |
+| 30 Nov 2026 | Pilot creative budget | **AED 500 cap** for the Stage 2 pilot month. Breakdown below. Separate from the AED 10,000 stock budget. Samples are not paid from this |
+| 30 Nov 2026 | Backup location | Owner's personal OneDrive, `OneDrive\PLAYON\Creative OS media\`. Command in `README.md` |
+| 30 Nov 2026 | Logo Kit | Added to `truth/logos/`. Original zip backed up. Kit ember measures `#D9552F`. Tagline lockup not approved. See `truth/logos/README.md` |
+| 30 Nov 2026 | Home hero photo | Made in ChatGPT from a simple prompt. Owner's view: the standard must be higher. It is the **bar to beat**, not a style reference, and is replaced once a better hero passes QA |
+| 30 Nov 2026 | Private GitHub repository | `joshuaburke42/playon-creative-os`, personal account |
 | 30 Nov 2026 | Launch range | Everything on the site launches: Prime Kit (AED 189), Release Set (AED 149), Reset Wrap (AED 129), The Full Set (AED 399), The PLAYON Tee (AED 129). The Full Set is sold. Product facts still unconfirmed are listed in `truth/products.json` |
-| 30 Nov 2026 | Accent colours | Use the brand colours in combination and test which works best. Ember `#F04E23` and burnt orange `#D9552F` are both test accents for social and video. Monochrome base. See `docs/PLAYBOOK.md` section 3 |
-| 30 Nov 2026 | Separate workspace | Creative OS lives in its own folder, `playon-creative-os`, next to the theme, with its own private repository on the owner's personal GitHub (repository not created yet) |
+| 30 Nov 2026 | Accent colours | Use the brand colours in combination and test which works best. Theme Ember `#F04E23` and kit ember `#D9552F` are both test accents for social and video. Monochrome base. See `docs/PLAYBOOK.md` section 3 |
+| 30 Nov 2026 | Separate workspace | Creative OS lives in its own folder, `playon-creative-os`, next to the theme |
 | 30 Nov 2026 | Pilot product and sport | Prime Kit, padel. Chosen by Claude at the owner's request: fewest parts to get exactly right, sold on every focus page, matches the existing padel hero. The Full Set follows from the same references |
 | 30 Nov 2026 | First campaign | The Long Game, core line "Play on." |
 | 30 Nov 2026 | Build order | Documents and truth files first, then prove quality by hand, then automate. No paid tools, integrations or dashboard until a stage is approved |
 | 30 Nov 2026 | Scripts | If scripts are needed later, use Node with built-in modules only (already installed). No Python or packages unless approved |
 
+### Pilot budget: AED 500
+
+Prices are estimates from memory, converted at 3.6725 AED to the US dollar. Each is checked on the provider's own page before any sign-up, and each sign-up is asked for separately. Every plan is monthly and cancelled before it renews unless the owner says otherwise.
+
+| Line | Estimate (AED) | What it buys |
+| --- | ---: | --- |
+| Image tool A, one month | 75 | First bake-off contender (around USD 20 a month) |
+| Image tool B, one month | 75 | Second bake-off contender (around USD 20 a month; some plans of this size also include short video) |
+| Video tool, one month | 130 | Image-to-video tests from approved stills (entry plans around USD 10 to 35) |
+| Extra generation credits | 100 | Only if a monthly allowance runs out mid-pilot |
+| Product photography basics | 60 | White and stone foam boards, a clamp and a phone tripod, for photographing samples |
+| Contingency | 60 | Price changes, 5 percent VAT on digital services, card currency fees |
+| **Total** | **500** | |
+
+Free, so not in the budget: editing (CapCut or DaVinci Resolve), compositing (Photopea or GIMP), backup (existing OneDrive), fonts (Inter is open source). Voice and music are not needed for the pilot; on-screen words only.
+
 ## Proposed
 
 | Decision | Recommendation |
 | --- | --- |
+| Reference scouting | Guided, Claude does the searching. Three kinds, handled differently: (1) style moodboard, links only, inspiration, never uploaded to an AI tool; (2) athlete and court references, made by us in Stage 2, so we own them; (3) product references, Claude shortlists supplier listings that match the proposed specs, owner asks suppliers for photos, permission and samples |
 | Pilot campaign concepts | Three: The moment before, Your kit your routine, After the last point. See `campaigns/long-game-01/brief.md` |
 | First athlete | ATH-01, padel player. One pack only until the pilot passes |
 | Product references | Real supplier photos or samples photographed on a plain background are the reference. AI-made product views only as labelled concepts until samples are verified |
-| Pilot budget cap | In the region of AED 400 to 600 for one month, one image tool and one video tool, monthly and cancellable |
 
 ## Open
 
 | Decision | Needed for | Notes |
 | --- | --- | --- |
-| Creative budget cap (AED) | Stage 2 | Separate from the AED 10,000 stock budget. No paid run until this is set |
-| Logo Kit on this laptop | Stage 2 | Not found on this laptop. SVG versions if the designer can supply them |
-| Supplier photos, specs and usage permission, or samples | Stage 2 | The single best quality investment |
-| Origin and licence of the home hero photo | Stage 2 | `playon-hero-padel-court.webp` in Shopify Files. Decides whether it can be a style reference or used in ads |
-| Backup location for `media/` | Stage 2 | A personal cloud folder |
-| Moodboard images | Stage 2 | Any images the owner likes, with where they came from |
+| Supplier photos, specs and usage permission, or samples | Stage 2 | The single best quality investment. Claude can shortlist suppliers (see Proposed) |
+| Moodboard | Stage 2 | Claude can scout; owner picks |
 | Image and video tools for the bake-off | Stage 2 | Candidates in `docs/BUILD-BRIEF.md` section 3. Re-check features, prices and commercial terms at the time |
+| Tagline lockup "BUILT TO PLAY LONGER" | Before any use | Not in the copy; close to a performance claim |
+| Horizontal and stacked lockups | Before any use | Owner's instruction was wordmark and single P only |
 | Coach name, qualification, routines and review | Stage 3 | Needed for any movement and for "six minutes" |
 | AI labelling and ad accounts | Stage 3 | Platform and UAE rules to check; personal business accounts only |
 | Full Set tee offer | Stage 3 | [CONFIRM OFFER] on the site. No asset mentions the free tee until confirmed |
-| Private GitHub repository | End of Stage 1 | Ask before creating |
