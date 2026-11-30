@@ -132,8 +132,13 @@
         "The fence clip in use is a concept until clubs are confirmed to allow it."
       ],
       "references": {
-        "status": "none",
-        "note": "To be designed with AI first (route A), then frozen as swing-trainer-concept-v001."
+        "status": "none frozen",
+        "note": "Working product reference: the step 1 concept image, media/raw/swing-trainer-design/playon_st-design_P1_studio.png, once saved."
+      },
+      "design_direction": {
+        "value": "Product type set by the owner on 30 Nov 2026: a slim racket-style handle, one long thin tube from the throat end, and a flat strap anchor with a clip. Working concept: padel-length handle about 15 cm, eight bevelled sides, plain matte black overgrip wrap, black butt cap with a flat black wrist cord, one kit ember (#D9552F) ring where the tube enters the handle, one slim smooth black tube, flat plain black strap with a small black snap hook.",
+        "status": "proposed",
+        "note": "A design choice, not a confirmed product fact. It differs from the approved copy above (three sleeved tubes, swivel joint, padded fence clip). Until the owner settles the open questions in docs/DECISIONS.md, the copy above stays as written and images are concepts. See truth/swing-trainer-design.md and truth/competitors.md."
       }
     },
     {

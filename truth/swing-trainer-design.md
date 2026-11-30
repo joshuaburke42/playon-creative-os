@@ -1,6 +1,6 @@
 # Job: design the PLAYON swing trainer (ST-DESIGN)
 
-Version 3, 30 November 2026. Status: **round 3 (the trainer in context) ready to run in ChatGPT.** First job of Stage 2 for the Court Ready range. Replaces the Prime Kit design job (`truth/prime-kit-design.md`). Earlier versions, with the round 1 and round 2 prompts, are in git history (commits `c0164e2` and `9507150`).
+Version 4, 30 November 2026. Status: **round 5 (the set-up before the game) ready to run in ChatGPT, once the step 1 product image is saved.** First job of Stage 2 for the Court Ready range. Replaces the Prime Kit design job (`truth/prime-kit-design.md`). Earlier versions, with the round 1 to 3 prompts, are in git history (commits `c0164e2`, `9507150` and `dbd1f8c`).
 
 ## Why this job exists
 
@@ -8,18 +8,23 @@ The swing trainer is the hero of the range and the pilot product (`docs/DECISION
 
 Until real samples match it, every image made from it carries: *Product concept shown. Final design may vary.* [OWNER TO CONFIRM WORDING]
 
-From round 3 the trainer is designed in context on a padel court, with hands and forearms but no faces and no full strokes (owner, 30 November 2026). The hero shot of a player mid-bandeja comes later, once the design is frozen, the fence clip question is answered and a coach can check the technique.
+From round 3 the trainer is designed in context on a padel court. The owner wants a player shown mid-bandeja (round 4). Stroke shots need a pose photo as the body reference, and a padel coach checks the technique before anything is published. Instructional footage is always real.
 
-## What is fixed (from `truth/products.json` products-v002)
+## Product type (owner, 30 November 2026)
 
-- **Handle:** shorter than a gym handle and shaped like a padel grip, with a wrist cord like a padel racket.
-- **Swivel joint:** between the handle and the tube, so the tube does not twist through overheads.
-- **Three tubes:** light, medium and heavy, colour-coded. They clip on and off. Each has a fabric sleeve.
-- **Padded fence clip** and a **door anchor.**
-- Monochrome brand: black `#0A0A0A`, white, stone `#E4E1DB`, stone light `#F4F2EE`, graphite `#5C5C5C`. One accent is allowed: kit ember `#D9552F`.
-- It must sit with the rest of the kit: graphite mini loop, white card, matte black case.
-- No logos, text, numbers or QR codes generated. The logo position on the handle is decided after the owner picks a design, and placed from the real file.
+The owner set the product type in round 4: **a slim racket-style handle, one long thin elastic tube coming out of the throat end of the handle, and a flat webbing strap anchor with a clip.** It is the same kind of product as The Force Grip. Making this type of product is fine; making it look like theirs is not (`truth/competitors.md`).
+
+**Working design (the step 1 concept, round 4):** a padel-length handle about 15 cm, eight bevelled sides tapering towards the top, a plain matte black overgrip wrap, a flared black butt cap with a flat black wrist cord, one small kit ember `#D9552F` ring where the tube enters the handle (the only colour), one slim smooth matte black tube, a flat plain black strap with a small black snap hook.
+
+**Still open (owner to decide, `docs/DECISIONS.md`):** one tube or three swappable resistance levels; a thin woven cover on the tube (the "cannot snap back" safety idea) or a plain tube; padel-length or longer handle; the door anchor. Each of these changes approved website copy, which still describes three sleeved tubes, a swivel and a padded fence clip.
+
+**Always:**
+
+- Monochrome brand: black `#0A0A0A`, white, stone `#E4E1DB`, stone light `#F4F2EE`, graphite `#5C5C5C`. One accent: kit ember `#D9552F`.
+- No logos, text, numbers or QR codes generated. The P mark position is decided once the design is frozen, and placed from the real file.
+- **Never attach a competitor's photo to an image tool.** Describe the product in words; use the owner's own photos and our own approved images as references.
 - **Original design.** Checked against `truth/competitors.md` every round. Nothing on its "Do not copy" list may appear.
+- Before stock is ordered, someone checks whether The Force Grip holds a patent or registered design on this product type. Claude can run a first search of public records; a professional check comes before paying a manufacturer.
 
 ## Round 1 result (30 November 2026)
 
@@ -42,156 +47,154 @@ Six images of the handle on its own (H1 Black overgrip, H2 Stone overgrip, H3 Mo
 - **What the owner said:** boring, unlikely to be noticed, and "just a padel handle with no context". The racket beside it was not needed.
 - **What Claude learned:** two problems, not one. (1) **No context:** the trainer only makes sense attached to something, under tension, in a hand. (2) **No identity:** without the background it is a padel grip on a bungee. It needs one signature detail that makes it a PLAYON product. The Force Grip's own images (`truth/competitors.md`) explain the product in one glance by showing it clipped, gripped and swung; we learn from that way of showing a product, but copy nothing on the do-not-copy list and none of their words.
 
-The plain reference views still come later (round 4), made from whichever design wins in context.
+The plain reference views still come later (see "Freeze" below).
 
-## Round 3: the trainer in context, three signature details
+## Round 3 result (30 November 2026)
 
-**What the owner approved, 30 November 2026:** design the trainer in context on a padel court. Hands and forearms may be shown; no faces, no full strokes. No racket for comparison.
+Nine images in context (S1 Ember collar, S2 Sculpted throat, S3 The colour is the line; fence, hand and courtside each). The prompts are in git history (commit `dbd1f8c`). **None chosen.** The owner: "nowhere near correct. It just looks like somebody's holding a paddle handle." Get the product right first, then the backgrounds.
 
-**Fixed for all three:** the round 2 handle shape (bevelled eight-sided padel grip about 13 cm long, butt cap with a flat black wrist cord, throat collar carrying the swivel), a woven fabric-sleeved elastic tube with a slightly gathered sleeve, matte materials, no text or logos.
+**What Claude learned:** the backgrounds were never the problem. The spec described a short, fat padel grip with three thick sleeved tubes and a padded cuff, so every image showed exactly that: a padel handle on a bungee. The product type itself was wrong. These nine were shared in chat only and are not on disk, so they are not logged.
 
-| Direction | Signature detail | Handle | Tube shown |
-| --- | --- | --- | --- |
-| S1 Ember collar | The throat collar and swivel are kit ember `#D9552F`: the one spark of colour on an all-black trainer | Black overgrip, black butt cap | Black sleeve |
-| S2 Sculpted throat | A larger, sculpted faceted throat collar (from H2_a), so the top of the handle has a shape of its own | Stone overgrip, black butt cap and collar | Kit ember sleeve |
-| S3 The colour is the line | A plain all-black handle; the long ember sleeved tube is the hero, a bold line across every frame | Black overgrip, black butt cap and collar | Kit ember sleeve, long and taut |
+## Round 4 result: product type reset (30 November 2026, run by the owner)
 
-**The three shots, the same in every direction,** so the directions can be compared fairly:
+The owner shared a product photo of The Force Grip and said "this is literally the product". That settles the **product type**: a slim racket-style handle, one long thin tube from the throat end of the handle, and a flat strap anchor with a clip (see "Product type" above). The look must be PLAYON's own (`truth/competitors.md`).
 
-1. **Fence:** the padded fence clip on the court's mesh fence, glass wall behind, the tube running taut out of frame.
-2. **Hand:** a close-up of a hand holding the handle like a padel racket, the wrist cord round the wrist, the tube pulling away towards the fence.
-3. **Courtside:** the whole trainer hanging from the fence clip at the side of the court, a plain unbranded padel bag on the bench below.
+What happened next, all run by the owner in ChatGPT:
 
-All shots are concepts. The fence clip in use is a concept until [CONFIRM CLUBS ALLOW FENCE CLIPS] is answered. Hands are a casting stand-in, not ATH-01 and not a real person, and are never presented as a customer or coach.
+1. **Two images made with The Force Grip's look** (hexagon pattern with green lines on the handle). Close on product type, but they carry the competitor's design. **Not usable, and never to be used as a reference** (the "unclear rights" hard fail). Lesson: an attached competitor photo overpowers any words; ChatGPT copies what it sees.
+2. **Step 1, the product in words only** (prompt below, no image attached). Its result is the product reference for everything that follows.
+3. **Step 2, a player mid-bandeja**, with the step 1 image attached. Result: the product was right for the first time (plain black overgrip handle, one ember ring, slim black tube, strap and snap hook, wrist cord on the wrist) and the court looked right. But the strap was on a post in front of him, so the tube ran across his face and would help the swing, not resist it; the pose read as a tennis serve; and the product was hard to see against the sky.
+4. **An edit to fix it made it worse:** the tube moved behind him but hung slack beside his head, he turned square to the camera, and the handle stayed cocked back like a serve.
+
+**What Claude learned:** AI image tools get light, places and faces right and get body mechanics and equipment physics wrong. A stroke needs stance, arm angles, the anchor point and a taut tube to be right at once; text cannot hold all of that, and repeated edits degrade the image. Two routes for any stroke shot: a **pose photo** (the owner or a friend in the correct position, attached as the body reference), or a real shoot with samples. Instructional footage must be real anyway.
+
+### Step 1 prompt: the product on its own (no image attached)
+
+```text
+Create a premium studio product photograph of an original padel swing trainer.
+Exactly three parts, nothing else:
+1. A slim handle about 15 cm long, shaped like the bottom of a padel racket:
+   eight bevelled sides, tapering slightly towards the top, wrapped in a plain
+   matte black overgrip with neat diagonal overlaps. A flared matte black butt
+   cap at the bottom with a short flat black wrist cord loop coming out of it.
+   A small matte burnt orange (#D9552F) ring where the tube enters the top of
+   the handle. That ring is the only colour.
+2. One long, slim, smooth matte black elastic tube coming out of the top of the
+   handle, laid in a big relaxed loop.
+3. At the far end of the tube, a flat plain black webbing strap about 25 cm long
+   with a sewn loop and a small matte black snap hook.
+Surface: matte warm off-white (#F4F2EE). Soft daylight from the left. Overhead.
+Plain surfaces only: no pattern, no hexagons, no lines, no green, no markings.
+No text, letters, logos or labels anywhere. 1:1.
+```
+
+Save the chosen result as `media/raw/swing-trainer-design/playon_st-design_P1_studio.png`. It is the product reference for round 5.
+
+## Round 5: the set-up before the game
+
+**Why this shot set:** the owner found a short looping clip of a player crouching to clip an anchor to a fence. It appears to be the animation at the top of The Force Grip's home page, so it is a guide to the **type** of shot only: never attached to ChatGPT, never recreated frame for frame. What it teaches: the set-up moment is real, readable and needs no complex technique, which is what AI does well; the crop is hands, product and body, no face; the feel is documentary, low and textured; and one simple action loops well as a short clip.
+
+**How ours differs:** a padel court (black welded mesh on square posts, glass walls, blue turf), never chain-link or tennis. Colour, never black and white (their look): evening floodlight, slightly muted, the ember ring the one spark. Our product, from the step 1 image.
+
+| Shot | Moment | Who is in it |
+| --- | --- | --- |
+| U1 Anchor | Hands loop the strap round a fence post and close the snap hook | Hands and forearms |
+| U2 Step back | Feet step back on the turf as the tube comes taut | Feet and lower legs |
+| U3 Wrist cord | The wrist cord slides on, the hand closes in a padel grip | Hand and wrist |
+| U4 Ready | Side-on, handle up, tube taut back to the post behind him | Body cropped at the shoulders, no face |
+
+U1 to U3 are what AI does well. U4 is the nearest to the bandeja and the most likely to need a pose photo; attach one if you have it. Each still could later become a 3 to 6 second clip.
+
+All shots are concepts. The trainer on the fence is a concept until [CONFIRM CLUBS ALLOW FENCE CLIPS] is answered. The player is fictional, not ATH-01 and not a real person, and is never presented as a customer or coach.
 
 ### How to run it in ChatGPT
 
-1. Open a **new chat** for each direction (S1, S2, S3). Each chat makes three images, one per shot, so you can also see whether ChatGPT keeps the design the same from shot to shot.
-2. First message: attach `media/raw/swing-trainer-design/playon_st-design_H2_a.png` and paste the direction's set-up text below. Wait for "Ready".
-3. Then send Shot 1, Shot 2 and Shot 3 (below), one at a time. Download each image at full size.
-4. One image per shot. Only regenerate if a shot is clearly wrong (wrong product, text in the image, a face, a broken hand). At most two tries.
-5. Save them into `media/raw/swing-trainer-design/` named `playon_st-design_S1_fence.png`, `playon_st-design_S1_hand.png`, `playon_st-design_S1_courtside.png`, and the same for S2 and S3. Nine images in total.
+1. Open **one new chat** for all four shots, so the player, court and light stay the same.
+2. First message: attach `playon_st-design_P1_studio.png` (the step 1 image) and nothing else. Paste the set-up text below. Wait for "Ready".
+3. Send U1, U2, U3 and U4 one at a time. For U4, also attach your pose photo if you have one. Download each image at full size.
+4. Do not edit an image more than once. If a shot is wrong, regenerate it from its prompt instead; repeated edits make it worse.
+5. Save them into `media/raw/swing-trainer-design/` (or Downloads, and Claude will move them) named `playon_st-design_U1_anchor.png`, `playon_st-design_U2_step-back.png`, `playon_st-design_U3_wrist-cord.png`, `playon_st-design_U4_ready.png`.
 6. Tell Claude when they are there.
 
 Cost: nothing extra, on the existing ChatGPT Plus plan.
 
-### Set-up S1: ember collar
+### Set-up text (first message, with the step 1 image attached)
 
 ```text
-In this chat we are designing one original product: a padel stroke trainer.
-The attached image shows the handle shape only: a bevelled eight-sided padel
-grip about 13 cm long with a butt cap, a wrist cord and a throat collar. Ignore
-the racket and the colours in the attachment.
-Design for this chat, to match exactly in every image:
-- Handle: that bevelled shape, wrapped in a matte black overgrip with neat
-  diagonal overlaps. Matte black butt cap. A short flat black wrist cord loop
-  coming out of the butt cap.
-- Signature detail: the throat collar at the top of the handle and the small
-  swivel joint it carries are burnt orange (#D9552F), matte. This is the only
-  colour on the trainer.
-- Tube: an elastic resistance tube about 1.2 m long inside a black woven fabric
-  sleeve, slightly gathered so it reads as stretchy, with small matte black
-  clips at each end.
-- Fence clip: a padded black fabric strap that wraps a fence bar, with a matte
-  black metal ring for the tube clip.
-Every image: no text, letters, numbers, logos or labels anywhere, no faces.
+The attached image is the exact product: an original padel swing trainer.
+Match it precisely in every image: plain matte black overgrip handle, one
+small burnt orange ring at the top of the handle, a flat black wrist cord,
+one slim smooth black tube, a flat black webbing strap with a small black
+snap hook. No pattern, no hexagons, no green, no text, no logos.
+In this chat we will make four photographs of one player setting it up at the
+side of a padel court before a game. Same player, same court and same evening
+light in every image.
+Court: black welded mesh panels on square black posts, glass walls, blue
+artificial turf, floodlights on at dusk. A padel court, not chain-link and not
+tennis.
+Player: a fit adult male recreational padel player in a plain dark training
+tee, plain dark shorts, plain dark socks and plain dark padel shoes. No logos
+anywhere. Never show his face.
+Style: documentary and editorial, low camera angles, fine film grain, slightly
+muted colour, the mesh fence used as texture. Colour, not black and white.
+No text, signs, logos or advertising boards anywhere.
 Reply "Ready" and wait.
 ```
 
-### Set-up S2: sculpted throat
+### U1: anchor
 
 ```text
-In this chat we are designing one original product: a padel stroke trainer.
-The attached image shows the handle shape only: a bevelled eight-sided padel
-grip about 13 cm long with a butt cap, a wrist cord and a faceted throat
-collar. Ignore the racket in the attachment.
-Design for this chat, to match exactly in every image:
-- Handle: that bevelled shape, wrapped in a warm stone beige (#E4E1DB)
-  overgrip with neat diagonal overlaps. Matte black butt cap. A short flat
-  black wrist cord loop coming out of the butt cap.
-- Signature detail: a sculpted, faceted matte black throat collar at the top
-  of the handle, larger and more distinctive than in the attachment, tapering
-  in clean flat facets to a small matte black swivel joint.
-- Tube: an elastic resistance tube about 1.2 m long inside a burnt orange
-  (#D9552F) woven fabric sleeve, slightly gathered so it reads as stretchy,
-  with small matte black clips at each end.
-- Fence clip: a padded black fabric strap that wraps a fence bar, with a matte
-  black metal ring for the tube clip.
-Every image: no text, letters, numbers, logos or labels anywhere, no faces.
-Reply "Ready" and wait.
+U1. A close, low-angle photograph from the side. He is bent down at the base
+of a square fence post, his hands looping the flat black strap round the post
+at about waist height and closing the snap hook onto the strap's loop. Hands
+and forearms in sharp focus. The slim black tube trails down from the strap
+onto the turf towards the camera. Glass wall and floodlights softly out of
+focus behind. 4:5.
 ```
 
-### Set-up S3: the colour is the line
+### U2: step back
 
 ```text
-In this chat we are designing one original product: a padel stroke trainer.
-The attached image shows the handle shape only: a bevelled eight-sided padel
-grip about 13 cm long with a butt cap, a wrist cord and a throat collar. Ignore
-the racket and the colours in the attachment.
-Design for this chat, to match exactly in every image:
-- Handle: that bevelled shape, wrapped in a matte black overgrip with neat
-  diagonal overlaps. Matte black butt cap and throat collar, a small matte
-  black swivel joint. A short flat black wrist cord loop coming out of the
-  butt cap. Completely plain.
-- Signature detail: the tube. An elastic resistance tube about 1.2 m long
-  inside a burnt orange (#D9552F) woven fabric sleeve, slightly gathered so it
-  reads as stretchy, with small matte black clips at each end. In every image
-  it forms one bold, clean line across the frame.
-- Fence clip: a padded black fabric strap that wraps a fence bar, with a matte
-  black metal ring for the tube clip.
-Every image: no text, letters, numbers, logos or labels anywhere, no faces.
-Reply "Ready" and wait.
+U2. A photograph at turf level. His feet step backwards away from the fence
+post across the blue turf. The slim black tube rises from the strap on the
+post and is just coming taut, running up out of frame to the handle in his
+hand. Focus on the tube and his front foot, shallow depth of field. Cropped
+at the knees. 4:5.
 ```
 
-### Shot 1: fence
+### U3: wrist cord
 
 ```text
-Shot 1, fence. A close-up editorial photograph on an outdoor padel court in
-the evening. The padded fence clip is wrapped around a bar of the court's black
-welded mesh fence, the tube clipped to its ring and running taut out of frame
-to the right, the trainer exactly as designed. Behind, out of focus, a glass
-wall of the court and warm floodlights. Low side light, fine film grain,
-slightly muted colour, shallow depth of field. Documentary feel, not posed
-advertising. No people. No text, signs, logos or advertising boards. 4:5.
+U3. A close-up of his right hand and wrist. He slides the flat black wrist
+cord over his wrist and closes his hand round the handle exactly as he would
+hold a padel racket. The burnt orange ring at the top of the handle catches
+the floodlight. The tube runs taut out of frame towards the fence. Real skin
+texture, relaxed grip, no strain. 4:5.
 ```
 
-### Shot 2: hand
+### U4: ready
 
 ```text
-Shot 2, hand. A close-up editorial photograph on the same padel court. An
-adult player's right hand and forearm hold the trainer's handle exactly as you
-would hold a padel racket, the wrist cord looped round the wrist. The tube runs
-taut away from the hand towards the fence, out of focus behind. Crop to the
-hand and forearm only: no face, no body. Plain black training top sleeve at
-the edge of frame, no logos. Real skin texture, relaxed grip, no strain. Low
-side light from the floodlights, fine film grain, slightly muted colour. No
-text, signs, logos or advertising boards. 4:5.
-```
-
-### Shot 3: courtside
-
-```text
-Shot 3, courtside. An editorial photograph at the side of the same padel court in
-the evening. The trainer hangs from the padded fence clip on the black mesh
-fence, the handle resting just above a courtside bench. On the bench, a plain
-black unbranded padel bag. The court surface and a glass wall beyond, softly
-out of focus, floodlights on. The trainer is the clear subject, in sharp focus.
-Calm, quiet, before the game. Low side light, fine film grain, slightly muted
-colour. No people. No text, signs, logos or advertising boards. 4:5.
+U4. A three-quarter view from behind his hitting shoulder, cropped at the
+shoulders so his face is not shown. He stands side-on to the net, handle held
+up beside and slightly in front of his head, elbow at about shoulder height,
+his other arm pointing up. The strap is on a fence post behind him at about
+head height, and the tube runs taut from the post to the handle, never across
+his face or body. If a pose photo is attached, match its body position
+exactly and take nothing else from it. Calm and balanced, no strain. 4:5.
 ```
 
 ### What Claude checks in each result
 
-- **The stop test:** would it make you stop scrolling? Does it look like a product you want, not a spare part?
-- **The job test:** can you tell at a glance what it does and where it goes?
-- **Identity:** is the signature detail visible and the same in all three shots?
-- **Padel:** a padel grip in a padel hold, a padel court (glass and mesh), not tennis or gym.
-- **Competitor check:** nothing from the do-not-copy list in `truth/competitors.md`. No bare D-shaped clip, no hexagon texture, no markings.
-- **Honesty:** no text, logos or faces; hands look real and relaxed, not straining; nothing implies a real club.
+- **The product:** matches the step 1 image. One ember ring, plain black handle, slim tube, strap and snap hook. Nothing from the "Do not copy" list in `truth/competitors.md`.
+- **The physics:** the tube runs from the strap to the handle, taut when it should be, never across the face or body.
+- **Padel:** welded mesh, glass and turf; a padel grip; no tennis or chain-link.
+- **The feel:** documentary, low, textured, in colour; the shot would make you stop scrolling.
+- **Honesty:** no faces, no text or logos, hands real and relaxed, nothing implying a real club or person.
 
-## Round 4: standard views and freeze
+## Freeze: standard views
 
-Hero three-quarter; handle close-up with the wrist cord; swivel and clip detail; the three tubes; fence clip on mesh; door anchor; scale beside a plain padel racket. Claude tests the logo position on the handle from the real file. The owner approves the set. It is saved to `media/approved/references/swing-trainer/` and frozen as `swing-trainer-concept-v001`. The owner's choices are recorded in `docs/DECISIONS.md` and the `design` field for the swing trainer in `truth/products.json` (status `proposed`: a design choice, not a confirmed fact).
+Once the open product questions are answered and the owner is happy with the product: hero three-quarter; handle close-up with the wrist cord and ember ring; the tube (or tubes); the strap and snap hook; door anchor if kept; scale in a hand. Claude tests the logo position on the handle from the real file. The owner approves the set. It is saved to `media/approved/references/swing-trainer/` and frozen as `swing-trainer-concept-v001`. The owner's choices are recorded in `docs/DECISIONS.md` and the `design` field for the swing trainer in `truth/products.json` (status `proposed`: a design choice, not a confirmed fact).
 
 ## Then the rest of the kit
 

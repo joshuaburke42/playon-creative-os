@@ -43,3 +43,9 @@ The Force Grip lists padel, so no PLAYON asset may say or imply "the first", "th
 - Do not use "Clip it", "Grip it", "Swing it" or any three-verb set built the same way, and do not lay out a three-panel set headed with verbs.
 - The draft supers for angle A in `campaigns/court-ready-launch/brief.md` ("Clip on. Swing. First point ready.") are too close to theirs. They must not go on an asset as written. New supers need the owner's sign-off in `docs/DECISIONS.md`, as all campaign words already do.
 - Our design shots are named fence, hand and courtside, not after their verbs.
+
+**Same product type, our own design (added 30 November 2026).** The owner set the swing trainer's product type to match theirs: a slim racket-style handle, one long thin tube from the throat end, and a flat strap anchor with a clip. That type is fine to make. Two lessons from round 4 of `truth/swing-trainer-design.md`:
+
+- **Never attach their photo to an image tool.** When their product photo was used, ChatGPT reproduced their hexagon pattern and green lines. Those two images are unusable and are never used as references.
+- **Their home page animation** (a player crouching to clip the anchor to a chain-link fence, in black and white) is a guide to the type of shot only. Ours: a padel court with welded mesh and glass, in colour, our product, never recreated frame for frame and never attached.
+- **Check before stock:** whether they hold a patent or registered design on this product type (`docs/DECISIONS.md`, Open).
