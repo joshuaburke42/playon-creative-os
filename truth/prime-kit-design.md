@@ -1,6 +1,6 @@
 # Job: design the Prime Kit (PK-DESIGN)
 
-Version 2, 30 November 2026. Status: **ready to run in ChatGPT.** First job of Stage 2.
+Version 2, 30 November 2026. Status: **replaced, kept as a record. Do not run.** The Prime Kit left the range on 30 November 2026 (`docs/DECISIONS.md`, Court Ready range). The graphite mini loop and white matte card from D3 carry over to the Court Ready Kit; the pouch, toggle and long band do not. The new first job is `truth/swing-trainer-design.md`. Round 2 below was never run.
 
 ## Why this job exists
 

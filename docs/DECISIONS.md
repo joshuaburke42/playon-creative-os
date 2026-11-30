@@ -1,24 +1,26 @@
 # Decision log
 
-Newest at the top of each table. Status is one of: **Confirmed** (owner said yes), **Proposed** (recommended, awaiting yes), **Open** (needs an answer).
+Newest at the top of each table. Status is one of: **Confirmed** (owner said yes), **Proposed** (recommended, awaiting yes), **Open** (needs an answer), **Replaced** (no longer applies, kept as a record).
 
 ## Confirmed
 
 | Date | Decision | Detail |
 | --- | --- | --- |
-| 30 Nov 2026 | Prime Kit design | **D3, graphite with a spark.** Graphite mini-loop and long band, stone cotton twill pouch with one kit ember toggle, white card. Master image `PKD-D3-a`. Logo rule: the wordmark sits **centred horizontally and vertically** on each item (band, pouch body, card), white on graphite, black on stone and white. Logo test `PKD-D3-a-logo-v003` |
+| 30 Nov 2026 | Pilot product | **The swing trainer on its own, product shots first, no people.** It is the hero and the hardest item to get right. The hero shot (a player mid-bandeja with the trainer on the fence) waits on two things: whether clubs allow fence clips, and correct padel technique, which AI often gets wrong |
+| 30 Nov 2026 | What carries over from the Prime Kit D3 design | Keep the **graphite mini loop** (`#5C5C5C` target) and the **white matte routine card**. Drop the stone twill pouch and its ember toggle, because the new case is matte black. Drop the long band, which is no longer in the range |
+| 30 Nov 2026 | Logo rule per item | Replace the single "wordmark centred on each item" rule with one rule per item: one small P mark on the case cover, the logo woven into the mini loop, a large clean monochrome wordmark on the towel, trainer handle [TO DESIGN]. Always placed in post from `truth/logos`, never generated |
+| 30 Nov 2026 | Words on assets | Website copy version 3 (`../playon-theme/docs/website-copy.md`) counts as approved copy. The hooks and supers in `campaigns/court-ready-launch/brief.md` are **not** approved until each is signed off here. Check "Still playing in 2045" in particular, as it may read as being about age |
+| 30 Nov 2026 | Court Ready range | The launch range changes, as set out in `../playon-theme/docs/SITE-BUILD-COURT-READY.md` (version 2): padel first, organised by moment (Pre, Perform, Post). PLAYON swing trainer (AED 199, the hero), Court Ready Kit (AED 299, the main offer), The Four (AED 999), quarterly refill (AED 99, coming at launch, not for sale). The PLAYON Tee is a free early-order offer only [CONFIRM OFFER]. Electrolytes are phase 2. The range and prices are **proposed, pending supplier quotes and samples**. Facts in `truth/products.json` products-v002. Replaces the launch range, pilot product and Prime Kit design below |
 | 30 Nov 2026 | Image tool | **ChatGPT Images 2.6** on the owner's existing personal ChatGPT Plus. No extra spend. No two-tool bake-off for now: Google AI Pro (Nano Banana and Veo) is added for one month only if ChatGPT cannot pass the scorecard on product or face consistency. Video tool chosen when the pilot reaches motion tests (Veo or Kling). Comparison in `docs/TOOLS.md` |
-| 30 Nov 2026 | Product references: route A | The Prime Kit's look is **designed with AI** in Creative OS. The owner chooses from concept options; the chosen design is frozen as the reference every product image copies. All product imagery is labelled as a concept until real samples match it. The approved design becomes the brief for suppliers. No suppliers or samples needed for the pilot |
+| 30 Nov 2026 | Product references: route A | The product look is **designed with AI** in Creative OS (set for the Prime Kit; carried to the Court Ready range on 30 Nov 2026). The owner chooses from concept options; the chosen design is frozen as the reference every product image copies. All product imagery is labelled as a concept until real samples match it. The approved design becomes the brief for suppliers. No suppliers or samples needed for the pilot |
 | 30 Nov 2026 | Supplier shortlist parked | `truth/suppliers.md` is kept for the stock decision, not used for the pilot. Stand-in samples dropped |
 | 30 Nov 2026 | Pilot creative budget | **AED 500 cap** for the Stage 2 pilot month. Breakdown below. Separate from the AED 10,000 stock budget. Samples are not paid from this |
 | 30 Nov 2026 | Backup location | Owner's personal OneDrive, `OneDrive\PLAYON\Creative OS media\`. Command in `README.md` |
 | 30 Nov 2026 | Logo Kit | Added to `truth/logos/`. Original zip backed up. Kit ember measures `#D9552F`. Tagline lockup not approved. See `truth/logos/README.md` |
 | 30 Nov 2026 | Home hero photo | Made in ChatGPT from a simple prompt. Owner's view: the standard must be higher. It is the **bar to beat**, not a style reference, and is replaced once a better hero passes QA |
 | 30 Nov 2026 | Private GitHub repository | `joshuaburke42/playon-creative-os`, personal account |
-| 30 Nov 2026 | Launch range | Everything on the site launches: Prime Kit (AED 189), Release Set (AED 149), Reset Wrap (AED 129), The Full Set (AED 399), The PLAYON Tee (AED 129). The Full Set is sold. Product facts still unconfirmed are listed in `truth/products.json` |
 | 30 Nov 2026 | Accent colours | Use the brand colours in combination and test which works best. Theme Ember `#F04E23` and kit ember `#D9552F` are both test accents for social and video. Monochrome base. See `docs/PLAYBOOK.md` section 3 |
 | 30 Nov 2026 | Separate workspace | Creative OS lives in its own folder, `playon-creative-os`, next to the theme |
-| 30 Nov 2026 | Pilot product and sport | Prime Kit, padel. Chosen by Claude at the owner's request: fewest parts to get exactly right, sold on every focus page, matches the existing padel hero. The Full Set follows from the same references |
 | 30 Nov 2026 | First campaign | The Long Game, core line "Play on." |
 | 30 Nov 2026 | Build order | Documents and truth files first, then prove quality by hand, then automate. No paid tools, integrations or dashboard until a stage is approved |
 | 30 Nov 2026 | Scripts | If scripts are needed later, use Node with built-in modules only (already installed). No Python or packages unless approved |
@@ -43,18 +45,34 @@ Free, so not in the budget: editing (CapCut or DaVinci Resolve), compositing (Ph
 
 | Decision | Recommendation |
 | --- | --- |
-| Pilot campaign concepts | Three: The moment before, Your kit your routine, After the last point. See `campaigns/long-game-01/brief.md` |
+| Pilot campaign | The Court Ready first test replaces the Long Game pilot (LG01): angles A (Rehearse every shot), B (First point ready) and C (The long game), two variants each. See `campaigns/court-ready-launch/brief.md` section 4. LG01 and its five jobs are kept as a record, not run |
 | First athlete | ATH-01, padel player. One pack only until the pilot passes |
 
 ## Open
 
 | Decision | Needed for | Notes |
 | --- | --- | --- |
-| Prime Kit standard views | Stage 2 | Owner runs the view prompts in `truth/prime-kit-design.md`, then approves the set to freeze `prime-kit-concept-v001` |
+| Swing trainer design | Stage 2 | Owner runs the three directions (T1 Tonal, T2 One spark, T3 Racket grip) in `truth/swing-trainer-design.md` and picks one. Replaces the Prime Kit standard views, which are no longer needed |
+| Fence clips allowed at clubs | Hero shot, FAQ, safety text | [CONFIRM CLUBS ALLOW FENCE CLIPS]. Until answered, the trainer on the fence is shown as a concept only |
+| What comes with the trainer alone | Swing trainer images | [CONFIRM WHAT ELSE COMES WITH THE TRAINER ALONE: ROUTINE CARD, POUCH]. Website copy DECISION 11 |
+| Refill contents and ordering | Refill images | [CONFIRM CONTENTS]. [CONFIRM HOW THE REFILL IS ORDERED]. Website copy DECISION 9 |
+| Kit your four offer | Angle F assets | [CONFIRM OFFER]. No asset mentions the free refill until confirmed |
+| Disclosure wording | Every product image | "Product concept shown. Final design may vary." [OWNER TO CONFIRM WORDING]. Website copy DECISION 8 |
+| Product specs | Product design and supplier brief | [HANDLE DIMENSIONS], [TUBE RESISTANCE LEVELS], tube colours, [CASE DIMENSIONS, CONFIRM WITH SUPPLIER], [TOWEL SIZE AND FABRIC], [MATERIALS], [LATEX-FREE OPTION] |
 | Moodboard review | Stage 2 | 12 links in `truth/moodboard.md` to mark Yes, No or Part |
 | Image and video tools for the bake-off | Stage 2 | Candidates in `docs/BUILD-BRIEF.md` section 3. Re-check features, prices and commercial terms at the time |
 | Tagline lockup "BUILT TO PLAY LONGER" | Before any use | Not in the copy; close to a performance claim |
 | Horizontal and stacked lockups | Before any use | Owner's instruction was wordmark and single P only |
 | Coach name, qualification, routines and review | Stage 3 | Needed for any movement and for "six minutes" |
 | AI labelling and ad accounts | Stage 3 | Platform and UAE rules to check; personal business accounts only |
-| Full Set tee offer | Stage 3 | [CONFIRM OFFER] on the site. No asset mentions the free tee until confirmed |
+| Tee offer | Stage 3 | [CONFIRM OFFER] on the Court Ready Kit, and [CONFIRM OFFER: ONE TEE OR FOUR] on The Four. No asset mentions the free tee until confirmed |
+
+## Replaced
+
+Kept as a record. None of these apply to new work.
+
+| Date | Decision | Detail as decided | Replaced by |
+| --- | --- | --- | --- |
+| 30 Nov 2026 | Launch range | Everything on the site launches: Prime Kit (AED 189), Release Set (AED 149), Reset Wrap (AED 129), The Full Set (AED 399), The PLAYON Tee (AED 129). The Full Set is sold. Product facts still unconfirmed are listed in `truth/products.json` | Court Ready range (30 Nov 2026) |
+| 30 Nov 2026 | Pilot product and sport | Prime Kit, padel. Chosen by Claude at the owner's request: fewest parts to get exactly right, sold on every focus page, matches the existing padel hero. The Full Set follows from the same references | Court Ready range (30 Nov 2026). New pilot product proposed above |
+| 30 Nov 2026 | Prime Kit design | **D3, graphite with a spark.** Graphite mini-loop and long band, stone cotton twill pouch with one kit ember toggle, white card. Master image `PKD-D3-a`. Logo rule: the wordmark sits **centred horizontally and vertically** on each item (band, pouch body, card), white on graphite, black on stone and white. Logo test `PKD-D3-a-logo-v003` | Court Ready range (30 Nov 2026). Parts proposed to carry over above. Images stay in `media/` as a record |

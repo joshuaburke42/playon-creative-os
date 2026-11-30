@@ -2,6 +2,13 @@
 
 Version 1, 30 November 2026. **Parked:** not needed for the creative pilot, because the Prime Kit is designed with AI first (route A). Kept for the stock decision, when the approved concept becomes the brief for suppliers.
 
+**Range change, 30 November 2026.** The Prime Kit is replaced by the Court Ready range (`truth/products.json` products-v002). What this means for this shortlist:
+
+- **Still useful:** the fabric mini loop candidates (now woven, with the logo in the weave) and the questions to send each supplier.
+- **No longer needed:** the light long-loop band and the drawstring pouch.
+- **Not yet scouted:** the swing trainer (handle, swivel joint, three latex tubes with fabric sleeves, padded fence clip, door anchor), the semi-rigid case, the clip-on court towel, the double ball and black overgrips. These need a new shortlist before the stock decision. The trainer is PLAYON's own design, so it needs a manufacturer who can make to a brief, not a catalogue item, and no existing trainer's handle design, name or photos may be copied.
+- Still parked for the creative pilot. Nobody has been contacted.
+
 First scouting pass by Claude Code from public listings. **Nothing here is verified.** Prices and minimum order quantities (MOQ) come from search snippets, change often, and are only a starting point. No supplier has been contacted. Contacting suppliers, ordering samples or paying anyone is the owner's decision.
 
 ## Why this matters for creative

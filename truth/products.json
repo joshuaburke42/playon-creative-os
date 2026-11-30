@@ -1,47 +1,72 @@
 {
-  "version": "products-v001",
+  "version": "products-v002",
   "updated": "2026-11-30",
-  "source": "../playon-theme/data/products.csv and ../playon-theme/docs/website-copy.md",
+  "replaces": "products-v001 (Prime Kit, Release Set, Reset Wrap, The Full Set, PLAYON Tee as a product). That range is withdrawn. Version 1 stays in git history only; do not use it for any new asset.",
+  "source": "../playon-theme/docs/SITE-BUILD-COURT-READY.md (version 2), ../playon-theme/data/products.csv and ../playon-theme/docs/website-copy.md (version 3)",
   "how_to_read": {
-    "status": "How confirmed a fact is, weakest to strongest: unknown, proposed, owner_approved_copy, supplier_confirmed, sample_verified. owner_approved_copy means it is in the approved website copy but nobody has checked it against a real product.",
-    "rule": "Only supplier_confirmed or sample_verified facts may be shown as definite in imagery. Everything else is depicted as a concept with the disclosure, or not depicted at all. Unknown stays unknown."
+    "status": "How confirmed a fact is, weakest to strongest: unknown, proposed, owner_approved_copy, supplier_confirmed, sample_verified. owner_approved_copy means it is in the website copy the owner approved but nobody has checked it against a real product. proposed means it is in a brief or a design choice, not yet in the approved copy.",
+    "rule": "Only supplier_confirmed or sample_verified facts may be shown as definite in imagery. Everything else is depicted as a concept with the disclosure, or not depicted at all. Unknown stays unknown.",
+    "range_status": "The whole launch range is proposed, pending supplier quotes and samples. Prices appear on the site but may still change."
   },
   "shared": {
+    "sport": {
+      "value": "Padel first. Other sports come later as new routines, not new products.",
+      "status": "owner_approved_copy"
+    },
+    "structure": {
+      "value": "Organised by moment: Pre (before the game), Perform (at changeovers), Post (after the game). Never by body area.",
+      "status": "owner_approved_copy"
+    },
+    "disclosure": {
+      "value": "Product concept shown. Final design may vary.",
+      "status": "proposed",
+      "placeholder": "[OWNER TO CONFIRM WORDING]",
+      "note": "Website copy DECISION 8. Use this wording on every product image until confirmed or replaced."
+    },
+    "latex": {
+      "value": "The tubes contain natural rubber latex.",
+      "status": "owner_approved_copy",
+      "open": "[CONFIRM WHETHER THE WOVEN MINI LOOP CONTAINS LATEX]. [LATEX-FREE OPTION]"
+    },
+    "logo_placement": {
+      "value": {
+        "case": "One small P mark on the cover",
+        "mini_loop": "Logo woven into the loop",
+        "court_towel": "Large clean monochrome wordmark",
+        "swing_trainer": "[TO DESIGN]",
+        "routine_card": "[TO DESIGN]"
+      },
+      "status": "proposed",
+      "note": "Rule per item set by the owner on 30 Nov 2026 (docs/DECISIONS.md), replacing the Prime Kit rule of a wordmark centred on each item. A design choice, not a confirmed product fact. Logos are always placed in post from truth/logos, never generated."
+    },
     "product_colours": {
       "value": null,
       "status": "unknown",
-      "note": "No product colour has been decided. Do not choose one in a prompt without owner approval."
-    },
-    "logo_placement": {
-      "value": null,
-      "status": "unknown",
-      "note": "Where and how big the logo sits on each item is not decided."
+      "note": "Only the colours listed against each item below are set. Do not choose any other colour in a prompt without owner approval."
     },
     "packaging": {
       "value": null,
       "status": "unknown",
-      "note": "Box, sleeve and print design not decided."
+      "note": "The Four's box and any outer packaging are not designed."
     }
   },
-  "products": [
+  "components": [
     {
-      "id": "prime-kit",
-      "name": "Prime Kit",
-      "price_aed": 189,
-      "launch": true,
-      "one_line": "Two bands, one card, one routine. Six minutes before you play.",
-      "role": "For before.",
-      "components": [
+      "id": "swing-trainer",
+      "name": "The PLAYON swing trainer",
+      "role": "Pre, and Perform with the light tube. The upper body and the stroke itself.",
+      "status": "owner_approved_copy",
+      "detail": "PLAYON's own design. A padel stroke trainer.",
+      "parts": [
         {
-          "id": "mini-loop",
-          "name": "Fabric mini-loop",
+          "id": "handle",
+          "name": "Padel handle with a wrist cord",
+          "detail": "Shorter than a gym handle and shaped like a padel grip, with a wrist cord like a padel racket.",
           "status": "owner_approved_copy",
-          "proposed_spec": "Anti-slip, medium resistance, 10 to 15 kg",
-          "proposed_spec_status": "proposed",
           "dimensions": {
             "value": null,
             "status": "unknown",
-            "placeholder": "[BAND DIMENSIONS AND RESISTANCE]"
+            "placeholder": "[HANDLE DIMENSIONS]"
           },
           "materials": {
             "value": null,
@@ -54,268 +79,390 @@
           }
         },
         {
-          "id": "long-loop",
-          "name": "Light long-loop band",
+          "id": "swivel",
+          "name": "Swivel joint",
+          "detail": "Stops the tube twisting through overheads.",
+          "status": "owner_approved_copy"
+        },
+        {
+          "id": "tubes",
+          "name": "Three colour-coded tubes: light, medium and heavy",
+          "detail": "Clip on and off. Each has a fabric sleeve so it cannot snap back.",
           "status": "owner_approved_copy",
-          "proposed_spec": "Light resistance, 5 to 10 kg",
-          "proposed_spec_status": "proposed",
-          "dimensions": {
+          "resistance": {
             "value": null,
             "status": "unknown",
-            "placeholder": "[BAND DIMENSIONS AND RESISTANCE]"
+            "placeholder": "[TUBE RESISTANCE LEVELS]"
+          },
+          "colours": {
+            "value": null,
+            "status": "unknown",
+            "note": "Colour-coded is approved; the three colours are not chosen."
           },
           "materials": {
-            "value": null,
-            "status": "unknown",
-            "placeholder": "[MATERIALS]"
-          },
-          "colour": {
-            "value": null,
-            "status": "unknown"
+            "value": "Natural rubber latex",
+            "status": "owner_approved_copy"
           }
         },
         {
-          "id": "pouch",
-          "name": "Pouch that lives in your bag",
+          "id": "fence-clip",
+          "name": "Padded fence clip",
+          "detail": "Clips to the court fence.",
           "status": "owner_approved_copy",
-          "proposed_spec": "Premium drawstring pouch",
-          "proposed_spec_status": "proposed",
-          "materials": {
-            "value": null,
-            "status": "unknown"
-          },
-          "colour": {
-            "value": null,
-            "status": "unknown"
-          }
+          "open": "[CONFIRM CLUBS ALLOW FENCE CLIPS]"
         },
         {
-          "id": "routine-card",
-          "name": "Wipe-clean routine card",
-          "status": "owner_approved_copy",
-          "detail": "English and Arabic, with a QR code to the videos",
-          "design": {
-            "value": null,
-            "status": "unknown",
-            "note": "Card artwork not designed. Do not generate readable text or a QR code; use a blank or blurred card."
-          }
-        }
-      ],
-      "latex": {
-        "value": "Contains natural rubber latex",
-        "status": "owner_approved_copy",
-        "note": "Copy says the bands contain latex. Confirm which band with the supplier."
-      },
-      "care": "Wipe clean. Keep out of direct sun. Check bands before each use and replace if nicked or worn.",
-      "references": {
-        "status": "master chosen, standard views to make",
-        "note": "Master PKD-D3-a (media/raw/prime-kit-design/playon_pk-design_D3_a.png). Freeze as prime-kit-concept-v001 once the owner approves the standard views."
-      },
-      "design": {
-        "version": "prime-kit-concept-v001 (in progress)",
-        "status": "proposed",
-        "note": "A design choice by the owner, 30 Nov 2026, not a confirmed product fact. Master image PKD-D3-a.",
-        "colours": {
-          "mini-loop": "graphite (#5C5C5C target)",
-          "long-loop": "graphite (#5C5C5C target)",
-          "pouch": "stone cotton twill (#E4E1DB target), stone cord, one kit ember (#D9552F) cord toggle",
-          "routine-card": "white, matte"
-        },
-        "logo": "Wordmark centred horizontally and vertically on each item: white on the graphite mini-loop, black on the pouch body and on the card. Placed in post from truth/logos, never generated."
-      }
-    },
-    {
-      "id": "release-set",
-      "name": "Release Set",
-      "price_aed": 149,
-      "launch": true,
-      "one_line": "Three firm tools for recovery.",
-      "role": "For after.",
-      "components": [
-        {
-          "id": "massage-ball",
-          "name": "Massage ball",
-          "status": "owner_approved_copy",
-          "proposed_spec": "Single ball, 6 to 7 cm, medium-firm",
-          "proposed_spec_status": "proposed",
-          "dimensions": {
-            "value": null,
-            "status": "unknown",
-            "placeholder": "[DIMENSIONS]"
-          },
-          "materials": {
-            "value": null,
-            "status": "unknown",
-            "placeholder": "[MATERIALS]"
-          },
-          "colour": {
-            "value": null,
-            "status": "unknown"
-          }
-        },
-        {
-          "id": "double-ball",
-          "name": "Double ball for either side of the spine",
-          "status": "owner_approved_copy",
-          "proposed_spec": "Peanut ball, 12 to 14 cm, medium-firm",
-          "proposed_spec_status": "proposed",
-          "dimensions": {
-            "value": null,
-            "status": "unknown",
-            "placeholder": "[DIMENSIONS]"
-          },
-          "materials": {
-            "value": null,
-            "status": "unknown",
-            "placeholder": "[MATERIALS]"
-          },
-          "colour": {
-            "value": null,
-            "status": "unknown"
-          }
-        },
-        {
-          "id": "short-roller",
-          "name": "Short roller",
-          "status": "owner_approved_copy",
-          "proposed_spec": "Foam roller, 30 cm, medium density",
-          "proposed_spec_status": "proposed",
-          "dimensions": {
-            "value": null,
-            "status": "unknown",
-            "placeholder": "[DIMENSIONS]"
-          },
-          "materials": {
-            "value": null,
-            "status": "unknown",
-            "placeholder": "[MATERIALS]"
-          },
-          "colour": {
-            "value": null,
-            "status": "unknown"
-          }
-        },
-        {
-          "id": "pouch",
-          "name": "Pouch",
-          "status": "owner_approved_copy",
-          "materials": {
-            "value": null,
-            "status": "unknown"
-          }
-        },
-        {
-          "id": "routine-card",
-          "name": "Routine card",
+          "id": "door-anchor",
+          "name": "Door anchor",
+          "detail": "For use at home.",
           "status": "owner_approved_copy"
         }
       ],
-      "care": "Wipe clean with a damp cloth.",
-      "references": {
-        "status": "none"
-      }
-    },
-    {
-      "id": "reset-wrap",
-      "name": "Reset Wrap",
-      "price_aed": 129,
-      "launch": true,
-      "one_line": "Hot or cold, wherever you need it.",
-      "role": "For the evening.",
-      "components": [
-        {
-          "id": "gel-pack",
-          "name": "Reusable gel pack",
-          "status": "owner_approved_copy",
-          "detail": "Stays flexible when frozen",
-          "dimensions": {
-            "value": null,
-            "status": "unknown",
-            "placeholder": "[DIMENSIONS]"
-          },
-          "heating_times": {
-            "value": null,
-            "status": "unknown",
-            "placeholder": "[HEATING TIMES]"
-          }
-        },
-        {
-          "id": "sleeve",
-          "name": "Soft sleeve with an adjustable strap",
-          "status": "owner_approved_copy",
-          "detail": "Fits a knee, a shoulder or the lower back. The gel never sits directly on skin.",
-          "materials": {
-            "value": null,
-            "status": "unknown",
-            "placeholder": "[MATERIALS]"
-          },
-          "colour": {
-            "value": null,
-            "status": "unknown"
-          }
-        }
-      ],
-      "safety": "Always use in the sleeve. Do not use for more than 20 minutes at a time, on broken skin, or while asleep. Follow the heating instructions exactly.",
-      "imagery_rule": "Show it worn in the sleeve, in a calm evening setting. Never on bare skin without the sleeve, never in a clinical or injury context, never while asleep.",
-      "references": {
-        "status": "none"
-      }
-    },
-    {
-      "id": "full-set",
-      "name": "The Full Set",
-      "price_aed": 399,
-      "launch": true,
-      "one_line": "Before, after, and the evening. All three, one box.",
-      "contains": [
-        "prime-kit",
-        "release-set",
-        "reset-wrap"
-      ],
-      "saving": "AED 68 less than buying the three separately",
-      "tee_offer": {
-        "value": "Early orders come with the PLAYON Tee while the first run lasts.",
-        "status": "unknown",
-        "placeholder": "[CONFIRM OFFER]",
-        "note": "Do not show or mention the free tee until confirmed."
-      },
-      "box": {
+      "sold_alone_includes": {
         "value": null,
-        "status": "unknown"
+        "status": "unknown",
+        "placeholder": "[CONFIRM WHAT ELSE COMES WITH THE TRAINER ALONE: ROUTINE CARD, POUCH]",
+        "note": "Website copy DECISION 11. Do not show a card or pouch with the trainer alone until confirmed."
       },
+      "uses": "Warm up the real shots against resistance: bandeja, víbora, bajada and volleys.",
+      "imagery_rules": [
+        "Never claim or imply it improves technique or power, or prevents or treats anything (including padel elbow). Show what it is and what you do with it.",
+        "Any stroke shown must be correct, safe padel technique. Use real footage for anything instructional.",
+        "Do not copy any existing swing trainer's handle design, name or photos.",
+        "The fence clip in use is a concept until clubs are confirmed to allow it."
+      ],
       "references": {
         "status": "none",
-        "note": "Built from the three products' references once they exist."
+        "note": "To be designed with AI first (route A), then frozen as swing-trainer-concept-v001."
       }
     },
     {
-      "id": "playon-tee",
-      "name": "The PLAYON Tee",
-      "price_aed": 129,
-      "launch": true,
-      "one_line": "A training tee, cut to move in.",
-      "detail": {
-        "value": "Light, quick-drying training tee. Small mark on the chest. PLAY ON. across the back. Unisex fit. Sizes S to XXL.",
-        "status": "owner_approved_copy"
-      },
-      "fabric": {
+      "id": "mini-loop",
+      "name": "Woven fabric mini loop, logo in the weave",
+      "role": "Pre. The legs and footwork: split steps and lateral movement.",
+      "status": "owner_approved_copy",
+      "proposed_spec": "Anti-slip, medium resistance, 10 to 15 kg",
+      "proposed_spec_status": "proposed",
+      "proposed_spec_note": "Carried from products-v001. Not restated in the Court Ready brief.",
+      "dimensions": {
         "value": null,
         "status": "unknown",
-        "placeholder": "[FABRIC]"
+        "placeholder": "[BAND DIMENSIONS AND RESISTANCE]"
       },
-      "size_guide": {
+      "materials": {
         "value": null,
         "status": "unknown",
-        "placeholder": "[SIZE GUIDE TABLE]"
+        "placeholder": "[MATERIALS]"
+      },
+      "latex": {
+        "value": null,
+        "status": "unknown",
+        "placeholder": "[CONFIRM WHETHER THE WOVEN MINI LOOP CONTAINS LATEX]"
+      },
+      "colour": {
+        "value": "graphite (#5C5C5C target)",
+        "status": "proposed",
+        "note": "From the Prime Kit D3 design (master PKD-D3-a). Carried into this kit by the owner on 30 Nov 2026 (docs/DECISIONS.md). A design choice, not a confirmed product fact."
+      },
+      "imagery_rule": "The trainer and the mini loop do different jobs. Never show the mini loop as a second upper-body band.",
+      "references": {
+        "status": "design candidate PKD-D3-a, not frozen"
+      }
+    },
+    {
+      "id": "court-towel",
+      "name": "Clip-on court towel, PLAYON branded",
+      "role": "Perform. Clips to the bag or the fence; used at every changeover.",
+      "status": "owner_approved_copy",
+      "size_and_fabric": {
+        "value": null,
+        "status": "unknown",
+        "placeholder": "[TOWEL SIZE AND FABRIC]"
+      },
+      "care": {
+        "value": null,
+        "status": "unknown",
+        "placeholder": "[TOWEL CARE]"
+      },
+      "clip": {
+        "value": null,
+        "status": "unknown",
+        "note": "How it clips is not designed."
+      },
+      "branding": {
+        "value": "Wordmark large and clean, monochrome, a quality weight of fabric",
+        "status": "proposed",
+        "note": "From campaigns/court-ready-launch/brief.md section 3. Colour not chosen."
+      },
+      "references": {
+        "status": "none"
+      }
+    },
+    {
+      "id": "double-ball",
+      "name": "Double ball",
+      "role": "Post. Forearms, calves, feet and back after the game.",
+      "status": "owner_approved_copy",
+      "proposed_spec": "Peanut ball, 12 to 14 cm, medium-firm",
+      "proposed_spec_status": "proposed",
+      "proposed_spec_note": "Carried from products-v001. Not restated in the Court Ready brief.",
+      "dimensions": {
+        "value": null,
+        "status": "unknown",
+        "placeholder": "[DIMENSIONS]"
+      },
+      "materials": {
+        "value": null,
+        "status": "unknown",
+        "placeholder": "[MATERIALS]"
       },
       "colour": {
         "value": null,
         "status": "unknown"
       },
-      "print_rule": "The chest mark and the back print are added from real artwork in post, never generated.",
+      "references": {
+        "status": "none"
+      }
+    },
+    {
+      "id": "routine-card",
+      "name": "Wipe-clean routine card",
+      "role": "All three moments.",
+      "status": "owner_approved_copy",
+      "detail": "English and Arabic, with a QR code to the videos. Sits in the lid of the case.",
+      "colour": {
+        "value": "white, matte",
+        "status": "proposed",
+        "note": "From the Prime Kit D3 design. Carried over by the owner on 30 Nov 2026. A design choice, not a confirmed product fact."
+      },
+      "design": {
+        "value": null,
+        "status": "unknown",
+        "note": "Card artwork not designed. Do not generate readable text or a QR code; use a blank or blurred card."
+      },
+      "references": {
+        "status": "none"
+      }
+    },
+    {
+      "id": "case",
+      "name": "Court Ready case",
+      "role": "Holds the whole kit. Goes alongside the player's own padel bag.",
+      "status": "owner_approved_copy",
+      "detail": "Semi-rigid, matte black, with a slot for each item and the card in the lid. Goes in a side pocket of a padel bag or clips to the outside with a strap loop. Keeps the tubes out of the heat of a car boot. The towel clips to the outside.",
+      "proposed_detail": {
+        "value": "Premium semi-rigid pouch, one small P mark on the cover, wipe-clean lining, strap loop",
+        "status": "proposed",
+        "note": "From SITE-BUILD-COURT-READY.md section 2. One small P mark is not in the approved copy."
+      },
+      "dimensions": {
+        "value": null,
+        "status": "unknown",
+        "placeholder": "[CASE DIMENSIONS, CONFIRM WITH SUPPLIER]"
+      },
+      "materials": {
+        "value": null,
+        "status": "unknown",
+        "placeholder": "[MATERIALS]"
+      },
+      "references": {
+        "status": "none"
+      }
+    },
+    {
+      "id": "overgrips",
+      "name": "Premium overgrips in PLAYON black",
+      "role": "Refill only.",
+      "status": "owner_approved_copy",
+      "quantity": {
+        "value": null,
+        "status": "unknown",
+        "placeholder": "[CONFIRM CONTENTS]"
+      },
       "references": {
         "status": "none"
       }
     }
-  ]
+  ],
+  "products": [
+    {
+      "id": "court-ready-kit",
+      "name": "Court Ready Kit",
+      "price_aed": 299,
+      "price_status": "proposed",
+      "launch": true,
+      "role": "The main offer.",
+      "one_line": "Everything for before, during and after the game, in one case.",
+      "contains": [
+        {
+          "moment": "Pre",
+          "component": "swing-trainer"
+        },
+        {
+          "moment": "Pre",
+          "component": "mini-loop"
+        },
+        {
+          "moment": "Perform",
+          "component": "court-towel"
+        },
+        {
+          "moment": "Post",
+          "component": "double-ball"
+        },
+        {
+          "moment": "All",
+          "component": "routine-card"
+        },
+        {
+          "moment": "All",
+          "component": "case"
+        }
+      ],
+      "offers": [
+        {
+          "value": "Early orders come with the PLAYON Tee while the first run lasts.",
+          "status": "unknown",
+          "placeholder": "[CONFIRM OFFER]"
+        },
+        {
+          "value": "When one of your playing partners buys a kit, you get a free refill. (Kit your four)",
+          "status": "unknown",
+          "placeholder": "[CONFIRM OFFER]"
+        }
+      ],
+      "imagery_rule": "Show the items by moment so the kit never looks padded out. The towel clips to the outside of the case.",
+      "references": {
+        "status": "none",
+        "note": "Built from the component references once they exist."
+      }
+    },
+    {
+      "id": "swing-trainer",
+      "name": "PLAYON swing trainer",
+      "price_aed": 199,
+      "price_status": "proposed",
+      "launch": true,
+      "role": "The hero, and the entry option.",
+      "one_line": "Rehearse your padel shots against resistance, on the court fence or at home.",
+      "contains": [
+        {
+          "component": "swing-trainer"
+        }
+      ],
+      "upsell": "Get the full Court Ready Kit for AED 100 more.",
+      "references": {
+        "status": "none"
+      }
+    },
+    {
+      "id": "the-four",
+      "name": "The Four",
+      "price_aed": 999,
+      "price_status": "proposed",
+      "launch": true,
+      "role": "The group and gift offer.",
+      "one_line": "Four Court Ready Kits in one box.",
+      "contains": [
+        {
+          "product": "court-ready-kit",
+          "quantity": 4
+        }
+      ],
+      "saving": "AED 197 less than four kits bought separately",
+      "box": {
+        "value": null,
+        "status": "unknown",
+        "placeholder": "[BOX DIMENSIONS]"
+      },
+      "offers": [
+        {
+          "value": "Early orders come with the PLAYON Tee while the first run lasts.",
+          "status": "unknown",
+          "placeholder": "[CONFIRM OFFER: ONE TEE OR FOUR]"
+        }
+      ],
+      "references": {
+        "status": "none"
+      }
+    },
+    {
+      "id": "quarterly-refill",
+      "name": "Quarterly refill",
+      "price_aed": 99,
+      "price_status": "proposed",
+      "launch": false,
+      "availability": "Shown as coming at launch, not for sale.",
+      "one_line": "A fresh tube, black overgrips and a new routine, every quarter.",
+      "contains": [
+        {
+          "component": "tubes",
+          "note": "A fresh tube for the swing trainer"
+        },
+        {
+          "component": "overgrips"
+        },
+        {
+          "item": "A new routine each quarter"
+        }
+      ],
+      "contents_status": {
+        "value": null,
+        "status": "unknown",
+        "placeholder": "[CONFIRM CONTENTS]"
+      },
+      "ordering": {
+        "value": null,
+        "status": "unknown",
+        "placeholder": "[CONFIRM HOW THE REFILL IS ORDERED: ONE ORDER EACH QUARTER OR REPEAT DELIVERY]"
+      },
+      "imagery_rule": "Never show it as available to buy now.",
+      "references": {
+        "status": "none"
+      }
+    }
+  ],
+  "not_products": [
+    {
+      "id": "playon-tee",
+      "name": "The PLAYON Tee",
+      "status": "unknown",
+      "placeholder": "[CONFIRM OFFER]",
+      "note": "A free early-order offer only, printed to order. Not for sale and no price. Do not show or mention it on an asset until the offer is confirmed. Any print is added from real artwork in post, never generated."
+    },
+    {
+      "id": "electrolytes",
+      "name": "Electrolytes",
+      "note": "Phase 2. Not on the site. Do not depict."
+    }
+  ],
+  "routines": [
+    {
+      "moment": "Pre",
+      "length": "6 minutes",
+      "when": "Before the booking, at the side of the court",
+      "kit": [
+        "swing-trainer",
+        "mini-loop"
+      ]
+    },
+    {
+      "moment": "Perform",
+      "length": "About 2 minutes",
+      "when": "At changeovers",
+      "kit": [
+        "court-towel",
+        "swing-trainer light tube"
+      ]
+    },
+    {
+      "moment": "Post",
+      "length": "6 minutes",
+      "when": "After the game",
+      "kit": [
+        "double-ball"
+      ]
+    }
+  ],
+  "routines_note": "Steps, lengths and any movement shown depend on [COACH NAME, QUALIFICATION] and [ROUTINE STEPS FROM COACH]. Do not show a routine as instruction until the coach has reviewed it."
 }
