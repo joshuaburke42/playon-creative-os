@@ -47,7 +47,7 @@ Three concepts, each a different reason to care. Two variants each, so six asset
 - **Premise:** The calm after a good game, and the habit of coming back next week.
 - **Hypothesis:** An emotional, product-light image builds more sign-ups than a product-led one.
 - **Hook:** A player sitting after the game, floodlights on, quietly pleased.
-- **Emotion:** Contentment, belonging.
+- **Emotion:** Contentment, belonging. Must read as an athlete after effort, not a leisure or club-lifestyle scene (the owner rejected that look in the moodboard).
 - **Product role:** None or minimal. Brand mood. The Release Set and Reset Wrap belong here once their references exist.
 - **Words:** "Ready for the next one." Join the list.
 - **Variants:** (a) still 4:5; (b) 9:16 still with a slow 3 to 6 second move made from it.

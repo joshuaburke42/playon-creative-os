@@ -26,6 +26,9 @@ Product: {{product_description}}. Match the attached product references, includi
 shape, materials, seams, proportions and colour. Add no new features.
 Environment: {{environment_description}}. Match the attached setting references.
 Light: {{lighting}}. Camera: {{camera}}. Composition: {{composition}}. Mood: {{mood}}.
+Style: documentary sports editorial, fine film grain, natural directional light,
+slightly muted colour, real textures. Not a posed advert, not a postcard sunset,
+not a fashion shoot, not a clinical or wellness look.
 Output: {{aspect_ratio}}, a clean image with {{negative_space}} for text added later.
 Do not add any text, letters, numbers, logos or brand marks.
 Do not change the person's identity or the product's shape. Add no other products.

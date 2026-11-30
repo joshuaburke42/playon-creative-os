@@ -49,8 +49,10 @@ Exactly four items, nothing else:
    {{card_colour}}, with nothing printed on it.
 Arrangement: an ordered flat lay with even spacing and correct relative sizes.
 Surface: matte warm stone-coloured paper (#E4E1DB).
-Light: soft, even studio daylight from the top left, gentle natural shadows.
+Light: soft directional daylight from the top left, gentle natural shadows.
 Camera: directly overhead, no perspective distortion.
+Style: calm and restrained, like premium skincare product photography. Honest
+matte materials, no gloss, generous space around the group. Not clinical.
 Output: 1:1, high resolution, photorealistic materials.
 No text, letters, numbers, logos, QR codes or labels anywhere. No other objects.
 ```

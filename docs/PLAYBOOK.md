@@ -12,9 +12,26 @@ PLAYON is about readiness and staying in the game. The emotional benefit is more
 
 ## 2. Art direction
 
-**Aim for:** editorial sports photography. Natural movement. Confident adult athletes with realistic fitness. Textured fabrics, real skin and materials. Considered negative space for text. Warm natural light: evening court light, early morning, soft indoor daylight. Authentic, contemporary UAE sports settings.
+**In one line:** a serious amateur sport brand photographed like an editorial, with products shown as calmly as a premium skincare brand shows a bottle. Set by the owner's moodboard review, 30 November 2026 (`truth/moodboard.md`).
 
-**Avoid:** neon gym stock-photo looks, fantasy physiques, glossy plastic skin, heavy filters, fake sweat, inconsistent shadows, crowded frames, lens flare clichés, generated text or logos.
+**People and action (the Rapha, Tracksmith, Satisfy feel):**
+- Real adults who play seriously. Effort and focus, never strain or drama.
+- Documentary and editorial, not posed advertising. Moments caught slightly off-centre.
+- Texture: fine film grain, real skin, fabric weave, chalky court surfaces, scuffed glass.
+- Natural light with direction and shadow: low side light, floodlights, overcast. Colour slightly muted.
+- The court as a graphic setting: glass panels, lines, mesh and structure used in the composition.
+
+**Products (the Aesop and On feel):**
+- One calm object or a tidy group on a warm neutral surface, with space around it.
+- Soft directional light, honest materials, no shine or gloss.
+- Clean and confident, never clinical.
+
+**Avoid:**
+- The recovery-gadget look: clinical white, blue-tech light, anatomy diagrams, therapy settings.
+- Leisure and club lifestyle: lounging, cocktails, sunlit social scenes.
+- Fashion shoots that happen to be on a court: styling over sport, posing with a racket.
+- Stock-photo clichés: postcard sunsets, lens flare, saturated golden hour, high fives, neon gyms.
+- Fantasy physiques, glossy plastic skin, fake sweat, inconsistent shadows, crowded frames, generated text or logos.
 
 **The interface stays monochrome.** Black, white, stone and graphite carry layouts. Photography carries the mood. An accent colour appears only in social and video (section 3).
 
