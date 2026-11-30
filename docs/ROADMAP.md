@@ -14,10 +14,13 @@ Not planned: automatic publishing, automatic ad spend, a dashboard before it is 
 
 ## Stage 2 in more detail
 
-1. Owner supplies logo kit, product references, budget cap, backup location.
-2. Build ATH-01: portrait, front, side and three-quarter views, full body in padel kit. Approve consistency.
-3. Build the padel court pack: wide, courtside, bench, evening and daytime light. Approve.
-4. Bake-off: shots S01 to S03 in two image tools with the same references. Score both. Pick one.
-5. Prime Kit: five ecommerce views (hero, kit contents flat lay, mini-loop detail, long band detail, card and pouch), then two lifestyle images.
-6. Two or three motion tests of 3 to 6 seconds from approved stills.
-7. Report: scores, attempts, cost per approved asset, what to fix.
+Done: logo kit, budget cap (AED 500), backup location. Still to do: moodboard review.
+
+1. Claude checks current tools, prices and terms; owner approves the two image tools and signs up.
+2. **Design the Prime Kit** (`truth/prime-kit-design.md`): concept options for the bands, pouch and card, made in both tools (this is also the first half of the bake-off). Owner picks one. It is frozen as `prime-kit-concept-v001`.
+3. Build ATH-01: portrait, front, side and three-quarter views, full body in padel kit. Approve consistency.
+4. Build the padel court pack: wide, courtside, bench, evening and daytime light. Approve.
+5. Bake-off, second half: shots S01 to S03 in both tools with the same references. Score both. Pick one.
+6. Prime Kit: five ecommerce views (hero, kit contents flat lay, mini-loop detail, long band detail, card and pouch), then two lifestyle images. All labelled as concept.
+7. Two or three motion tests of 3 to 6 seconds from approved stills.
+8. Report: scores, attempts, cost per approved asset, what to fix.

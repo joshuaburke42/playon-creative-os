@@ -6,6 +6,8 @@ Newest at the top of each table. Status is one of: **Confirmed** (owner said yes
 
 | Date | Decision | Detail |
 | --- | --- | --- |
+| 30 Nov 2026 | Product references: route A | The Prime Kit's look is **designed with AI** in Creative OS. The owner chooses from concept options; the chosen design is frozen as the reference every product image copies. All product imagery is labelled as a concept until real samples match it. The approved design becomes the brief for suppliers. No suppliers or samples needed for the pilot |
+| 30 Nov 2026 | Supplier shortlist parked | `truth/suppliers.md` is kept for the stock decision, not used for the pilot. Stand-in samples dropped |
 | 30 Nov 2026 | Pilot creative budget | **AED 500 cap** for the Stage 2 pilot month. Breakdown below. Separate from the AED 10,000 stock budget. Samples are not paid from this |
 | 30 Nov 2026 | Backup location | Owner's personal OneDrive, `OneDrive\PLAYON\Creative OS media\`. Command in `README.md` |
 | 30 Nov 2026 | Logo Kit | Added to `truth/logos/`. Original zip backed up. Kit ember measures `#D9552F`. Tagline lockup not approved. See `truth/logos/README.md` |
@@ -39,17 +41,16 @@ Free, so not in the budget: editing (CapCut or DaVinci Resolve), compositing (Ph
 
 | Decision | Recommendation |
 | --- | --- |
-| Reference scouting | Guided, Claude does the searching. Three kinds, handled differently: (1) style moodboard, links only, inspiration, never uploaded to an AI tool; (2) athlete and court references, made by us in Stage 2, so we own them; (3) product references, Claude shortlists supplier listings that match the proposed specs, owner asks suppliers for photos, permission and samples |
 | Pilot campaign concepts | Three: The moment before, Your kit your routine, After the last point. See `campaigns/long-game-01/brief.md` |
 | First athlete | ATH-01, padel player. One pack only until the pilot passes |
-| Product references | Real supplier photos or samples photographed on a plain background are the reference. AI-made product views only as labelled concepts until samples are verified |
+| Prime Kit design direction | Monochrome: black or graphite bands, stone pouch, white card, logo small and tonal. Options to choose from in `truth/prime-kit-design.md` |
 
 ## Open
 
 | Decision | Needed for | Notes |
 | --- | --- | --- |
-| Supplier photos, specs and usage permission, or samples | Stage 2 | The single best quality investment. Claude can shortlist suppliers (see Proposed) |
-| Moodboard | Stage 2 | Claude can scout; owner picks |
+| Prime Kit design | Stage 2, first job | Owner picks one of the concept options, then it is frozen |
+| Moodboard review | Stage 2 | 12 links in `truth/moodboard.md` to mark Yes, No or Part |
 | Image and video tools for the bake-off | Stage 2 | Candidates in `docs/BUILD-BRIEF.md` section 3. Re-check features, prices and commercial terms at the time |
 | Tagline lockup "BUILT TO PLAY LONGER" | Before any use | Not in the copy; close to a performance claim |
 | Horizontal and stacked lockups | Before any use | Owner's instruction was wordmark and single P only |
