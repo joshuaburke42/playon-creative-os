@@ -1,0 +1,22 @@
+# Media: large files live here locally and in the personal backup, never in git
+media/
+
+# Secrets and account details
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# Logs and tool caches
+*.log
+logs/
+.cache/
+tmp/
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
