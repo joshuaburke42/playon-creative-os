@@ -6,6 +6,7 @@ Newest at the top of each table. Status is one of: **Confirmed** (owner said yes
 
 | Date | Decision | Detail |
 | --- | --- | --- |
+| 30 Nov 2026 | Image tool | **ChatGPT Images 2.6** on the owner's existing personal ChatGPT Plus. No extra spend. No two-tool bake-off for now: Google AI Pro (Nano Banana and Veo) is added for one month only if ChatGPT cannot pass the scorecard on product or face consistency. Video tool chosen when the pilot reaches motion tests (Veo or Kling). Comparison in `docs/TOOLS.md` |
 | 30 Nov 2026 | Product references: route A | The Prime Kit's look is **designed with AI** in Creative OS. The owner chooses from concept options; the chosen design is frozen as the reference every product image copies. All product imagery is labelled as a concept until real samples match it. The approved design becomes the brief for suppliers. No suppliers or samples needed for the pilot |
 | 30 Nov 2026 | Supplier shortlist parked | `truth/suppliers.md` is kept for the stock decision, not used for the pilot. Stand-in samples dropped |
 | 30 Nov 2026 | Pilot creative budget | **AED 500 cap** for the Stage 2 pilot month. Breakdown below. Separate from the AED 10,000 stock budget. Samples are not paid from this |
