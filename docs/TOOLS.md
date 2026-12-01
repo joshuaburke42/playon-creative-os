@@ -1,8 +1,22 @@
 # Tools: comparison and recommendation
 
-Researched 30 November 2026 by Claude Code from public pages (sources at the end). Prices in US dollars as listed, converted at 3.6725 AED. Prices and limits change often: each one is re-checked on the provider's own page at sign-up. **Nothing has been signed up for.**
+Researched 30 November 2026 by Claude Code from public pages (sources at the end). Prices in US dollars as listed, converted at 3.6725 AED. Prices and limits change often: each one is re-checked on the provider's own page at sign-up. **Nothing has been paid for.** ChatGPT Plus was already the owner's.
 
-## Decision, 30 November 2026
+## Decision, 1 December 2026: Google AI Studio
+
+Image work moves from ChatGPT to **Google AI Studio** (`aistudio.google.com`), Google's workspace for its Gemini models, including the image model often called Nano Banana. The owner's reason: after several ChatGPT rounds the product kept drifting, and Google's model is known for keeping a product the same across shots when given a reference image.
+
+Before the first image:
+
+- **Personal Google account only.** If a work account is offered, stop.
+- **Cost:** AI Studio has a free allowance for trying its models. Check on the page whether image generation is free on your account. If it asks for a billing account or a paid plan, note the price and ask before adding a card. Any spend goes in `log/costs.csv` against the AED 500 pilot cap.
+- **Terms:** read who owns the outputs, and whether uploads and prompts on the free tier may be reviewed or used to improve Google's products. Fine for concept images, but worth knowing for an unreleased design. Record the link in `log/costs.csv` notes.
+- **Watermark:** Google adds an invisible SynthID mark and may add a visible one. That is fine: concept images carry the disclosure anyway.
+- **Logging:** tool `Google AI Studio`, model as named on screen, settings (aspect ratio, any temperature or quality setting) in `log/assets.csv`.
+
+The ChatGPT images made so far stay in `media/` and the log as they are. The comparison below is kept for the video decision.
+
+## Decision, 30 November 2026 (replaced)
 
 The owner already has **ChatGPT Plus**, so the pilot starts with ChatGPT Images 2.6 alone, at no extra cost. Google AI Pro is held in reserve: added for one month only if ChatGPT fails the scorecard on product or face consistency. The video tool is chosen at the motion-test step. The comparison below is kept for that decision.
 

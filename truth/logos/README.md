@@ -18,7 +18,7 @@ Each comes in black, white, stone and ember, on transparent or solid backgrounds
 ## Colours measured in the files
 
 - Black `#0A0A0A`, white `#FFFFFF`, stone `#E4E1DB`: match the theme.
-- **The kit's "ember" is `#D9552F`**, not the theme's Ember `#F04E23`. This explains the earlier mismatch. Both stay as test accents (see `docs/PLAYBOOK.md` section 3).
+- **The kit's "ember" is `#D9552F`**, not the theme's Ember `#F04E23`. This explains the earlier mismatch. Since 1 December 2026 `#D9552F` is the one PLAYON Ember; `#F04E23` is only the theme's sale badge setting (see `docs/PLAYBOOK.md` section 3).
 
 ## Rules
 

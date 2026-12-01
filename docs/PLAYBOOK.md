@@ -33,24 +33,25 @@ PLAYON is about readiness and staying in the game. The emotional benefit is more
 - Stock-photo clichés: postcard sunsets, lens flare, saturated golden hour, high fives, neon gyms.
 - Fantasy physiques, glossy plastic skin, fake sweat, inconsistent shadows, crowded frames, generated text or logos.
 
-**The interface stays monochrome.** Black, white, stone and graphite carry layouts. Photography carries the mood. An accent colour appears only in social and video (section 3).
+**The interface stays monochrome.** Black, white, stone and graphite carry layouts. Photography carries the mood. Ember appears on the product and in small touches in social and video (section 3).
 
 **Shot library to build up over time:** product in use; close-up hands with the kit; kit reveal from the bag; courtside preparation; wide action; post-session ritual.
 
-## 3. Colour in social and video
+## 3. Colour
 
 The base is monochrome: Black `#0A0A0A`, White `#FFFFFF`, Stone `#E4E1DB`, Stone light `#F4F2EE`, Graphite `#5C5C5C`.
 
-Two accents are approved for testing in social and video only. Neither is used on the website, apart from the existing sale badge setting.
+**One accent: PLAYON Ember `#D9552F`** (owner, 1 December 2026). It is the colour of the Logo Kit ember files, the website placeholder banners and the ring on the swing trainer.
 
-| Accent | Hex | Note |
-| --- | --- | --- |
-| Ember (theme) | `#F04E23` | Brighter, more energetic. The theme's reserved social colour |
-| Kit ember | `#D9552F` | Softer, warmer. The "ember" used in the Logo Kit files, and the site's hero placeholder colour |
+Where Ember is used:
 
-The ember logo files are in kit ember (`#D9552F`). When testing the theme Ember, use a white or black logo on it, never the kit ember logo, so two oranges never sit together.
+- **On the product:** the swing trainer ring, its only colour.
+- **In social and video:** small touches only. An end card, a thin rule, a CTA pill, a single word. Never a full-colour wash over a photo.
+- **Not on the website**, which stays monochrome. The theme has a separate setting called Ember (`#F04E23`) for an optional sale badge; it is not a PLAYON brand colour and is never used in creative.
 
-**How we test them:** the accent is one variable. Compare the same image, the same words and the same audience with only the accent changed, so the result means something. Accent use is small: an end card, a thin rule, a CTA pill, a single word. Never a full-colour wash over a photo. Check contrast: white text on either accent at small sizes is close to the 4.5 to 1 limit, so use black text on the accent or keep white text large.
+Never put two oranges in one frame. Check contrast: white text on Ember at small sizes is close to the 4.5 to 1 limit, so use black text on Ember or keep white text large.
+
+The earlier plan to test two accents against each other (`#F04E23` against `#D9552F`) is dropped: with Ember on the product, a second orange would look like a mistake.
 
 ## 4. Type and logo in post
 

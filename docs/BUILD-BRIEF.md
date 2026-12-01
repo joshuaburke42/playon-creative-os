@@ -473,7 +473,7 @@ Do not report the engine as production-ready merely because documentation exists
 | Engine location | Separate local sibling workspace and private repo; theme docs link only |
 | Final launch range and pricing | Unresolved; reconcile current store data and supplier-led lean assortment |
 | Product imagery | Concept renders labelled until sample verification; use real supplier/sample evidence |
-| Visual palette | Monochrome base; confirm `#D9552F` vs `#F04E23` accent |
+| Visual palette | Monochrome base; one accent, PLAYON Ember `#D9552F` (decided 1 December 2026, `docs/DECISIONS.md`) |
 | Brand narrative | Readiness and lasting participation; current injury/body-area-oriented store content requires a separate review |
 | First product and sport | One kit and padel-led campaign proposed, not confirmed |
 | First campaign | The Long Game proposed; founder approval required |

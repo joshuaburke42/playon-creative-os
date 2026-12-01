@@ -1,13 +1,40 @@
 {
-  "version": "brand-v001",
-  "updated": "2026-11-30",
+  "version": "brand-v002",
+  "updated": "2026-12-01",
   "source": "../playon-theme/docs/BUILD-BRIEF.md section 3, ../playon-theme/config/settings_schema.json, docs/DECISIONS.md",
   "name": "PLAYON",
   "core_line": "Play on.",
   "positioning": "Warm-up and recovery kit with routines, for people who take their game seriously. Readiness and staying in the game.",
-  "tone": ["serious", "confident", "plain", "short sentences", "no jokes"],
-  "words_to_use": ["prepare", "prepared", "ready", "warm-up", "recovery", "focus", "routine", "switch on", "range", "move well"],
-  "words_to_avoid": ["pain", "ache", "stiff", "sore", "old", "injury prevention", "strengthen", "fix", "performance gains"],
+  "tone": [
+    "serious",
+    "confident",
+    "plain",
+    "short sentences",
+    "no jokes"
+  ],
+  "words_to_use": [
+    "prepare",
+    "prepared",
+    "ready",
+    "warm-up",
+    "recovery",
+    "focus",
+    "routine",
+    "switch on",
+    "range",
+    "move well"
+  ],
+  "words_to_avoid": [
+    "pain",
+    "ache",
+    "stiff",
+    "sore",
+    "old",
+    "injury prevention",
+    "strengthen",
+    "fix",
+    "performance gains"
+  ],
   "colours": {
     "base": {
       "black": "#0A0A0A",
@@ -16,12 +43,11 @@
       "stone_light": "#F4F2EE",
       "graphite": "#5C5C5C"
     },
-    "test_accents": {
-      "theme_ember": "#F04E23",
-      "kit_ember": "#D9552F"
-    },
-    "note": "The Logo Kit's ember files measure #D9552F. The theme's Ember setting is #F04E23.",
-    "accent_rule": "Social and video only. Both accents are tested against each other as a single variable. Not used on the website except the existing sale badge setting."
+    "note": "PLAYON Ember is #D9552F: the colour of the Logo Kit ember files, the website placeholder banners (theme setting color_placeholder) and the ring on the swing trainer. The theme also has a setting called Ember (#F04E23); it is used only for the optional sale badge and is not a PLAYON brand colour.",
+    "accent_rule": "Ember is the one accent. Used for the swing trainer ring (the product's only colour) and small touches in social and video: an end card, a thin rule, a CTA pill, a single word. Never a full-colour wash over a photo, never two oranges in one frame, and not used for website layouts. Use black text on Ember, or keep white text large (contrast).",
+    "accent": {
+      "ember": "#D9552F"
+    }
   },
   "type": {
     "headline": "Inter Light 300, capitals, tight line height",
@@ -32,7 +58,10 @@
   "logo": {
     "source": "Owner's PLAYON Logo Kit, PNG only, in truth/logos/. See truth/logos/README.md.",
     "tagline_lockup": "Reads 'BUILT TO PLAY LONGER'. Not approved: not in the copy and close to a performance claim.",
-    "approved_marks": ["wordmark", "single P"],
+    "approved_marks": [
+      "wordmark",
+      "single P"
+    ],
     "open_question": "Owner said 'main logo'; read as the plain wordmark, not the lockups. Not yet confirmed.",
     "rule": "Placed in post from the real file. Never typed in a font or generated."
   },
