@@ -132,13 +132,13 @@
         "The fence clip in use is a concept until clubs are confirmed to allow it."
       ],
       "references": {
-        "status": "working reference chosen, not frozen",
-        "note": "STD-P1-b, media/raw/swing-trainer-design/playon_st-design_P1_b.png, chosen by the owner on 1 Dec 2026 as the working product reference. A design concept, not a confirmed product."
+        "status": "none",
+        "note": "P1_b withdrawn by the owner on 1 Dec 2026. Fresh start in Google AI Studio: working base AIS-01 (edits only, not a reference) until a clean version without the hexagon pattern or generated text is approved."
       },
       "design_direction": {
         "value": "Product type set by the owner on 30 Nov 2026: a slim racket-style handle, one long thin tube from the throat end, and a flat strap anchor with a clip. Working concept: padel-length handle about 15 cm, eight bevelled sides, plain matte black overgrip wrap, black butt cap with a flat black wrist cord, one kit ember (#D9552F) ring where the tube enters the handle, one slim smooth black tube, flat plain black strap with a small black snap hook.",
         "status": "proposed",
-        "note": "A design choice, not a confirmed product fact. It differs from the approved copy above (three sleeved tubes, swivel joint, padded fence clip). Until the owner settles the open questions in docs/DECISIONS.md, the copy above stays as written and images are concepts. See truth/swing-trainer-design.md and truth/competitors.md."
+        "note": "A design choice, not a confirmed product fact. It differs from the approved copy above (three sleeved tubes, swivel joint, padded fence clip). Until the owner settles the open questions in docs/DECISIONS.md, the copy above stays as written and images are concepts. See truth/swing-trainer-design.md and truth/competitors.md. On 1 Dec 2026 the owner set aside the P1_b concept and restarted in Google AI Studio; see docs/DECISIONS.md."
       }
     },
     {

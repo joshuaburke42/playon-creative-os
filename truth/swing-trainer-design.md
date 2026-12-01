@@ -1,6 +1,6 @@
 # Job: design the PLAYON swing trainer (ST-DESIGN)
 
-Version 5, 1 December 2026. Status: **the reference set (V1 to V5) ready to run in Google AI Studio, from P1_b.** Round 5 (set-up shots) follows once the set is frozen. First job of Stage 2 for the Court Ready range. Replaces the Prime Kit design job (`truth/prime-kit-design.md`). Earlier versions, with the round 1 to 3 prompts, are in git history (commits `c0164e2`, `9507150` and `dbd1f8c`).
+Version 6, 1 December 2026. Status: **fresh start in Google AI Studio: V2 (three handle patterns) ready to run from AIS-01.** P1_b and all ChatGPT images are set aside. First job of Stage 2 for the Court Ready range. Replaces the Prime Kit design job (`truth/prime-kit-design.md`). Earlier versions, with the round 1 to 3 prompts, are in git history (commits `c0164e2`, `9507150` and `dbd1f8c`).
 
 ## Why this job exists
 
@@ -88,72 +88,76 @@ Plain surfaces only: no pattern, no hexagons, no lines, no green, no markings.
 No text, letters, logos or labels anywhere. 1:1.
 ```
 
-**Result (1 December 2026):** two good images, logged as `STD-P1-a` and `STD-P1-b`. **The owner chose P1_b** (`media/raw/swing-trainer-design/playon_st-design_P1_b.png`): the bevelled sides show near the top of the handle. It is the working product reference for round 5 and every later image, until the design is frozen.
+**Result (1 December 2026):** two good images, logged as `STD-P1-a` and `STD-P1-b`. **The owner chose P1_b** (`media/raw/swing-trainer-design/playon_st-design_P1_b.png`): the bevelled sides show near the top of the handle. It was the working product reference until the owner withdrew it later the same day (see "Fresh start" below).
 
-## The reference set (the digital twin), in Google AI Studio
+## Fresh start in Google AI Studio (1 December 2026)
 
-**What it is:** five plain studio views of the trainer, all copied from P1_b, so the product looks exactly the same in every later image. Once the owner approves the set it is frozen as `swing-trainer-concept-v001` and attached to every trainer image from then on, instead of P1_b alone.
+**What the owner decided:** P1_b is withdrawn and all ChatGPT images are set aside. The new starting point is the owner's first Google AI Studio product shot, `AIS-01`: a slim tapered handle with orange end caps, one thin black tube, a flat black strap with a clip. The owner wants it close to The Force Grip's product type, with four changes: a different handle pattern, a logo that looks woven into the strap, less bunching of the tube, and a square image.
 
-**What it shows:** the working design in P1_b, one tube. If the owner later chooses three tubes, a tube cover or the door anchor (`docs/DECISIONS.md`, Open), the set gets a version 2. Nothing in it is a confirmed product fact.
+**Claude's review of AIS-01:** a big step up in finish and realism. Two things stop it being used as it is:
 
-### How to run it in Google AI Studio
+1. **It is The Force Grip's design in our colours.** The hexagon pattern, the D-shaped clip and a brand name printed along the strap are all their signature (`truth/competitors.md`). The new pattern removes the biggest one.
+2. **"PLAYON" on the strap is generated text,** not the real wordmark. Logos are always placed from the real artwork afterwards.
 
-1. Sign in at `aistudio.google.com` with your **personal** Google account. Read the checks in `docs/TOOLS.md` first (cost, terms).
-2. Choose Google's **image generation model** in the model list (often called Nano Banana; use the newest image model shown). If there is an aspect ratio setting, set **1:1**.
-3. Open **one new chat** for all five views, so the model keeps the product in mind.
-4. First message: attach `playon_st-design_P1_b.png` (from Downloads or `media/raw/swing-trainer-design/`) and **nothing else**. Paste the set-up text below.
-5. Then send V1 to V5, one at a time. Download each image at full size.
-6. If a view is wrong, **regenerate it** from its prompt. Do not edit an image more than once; repeated edits drift. At most two tries per view.
-7. Save them to Downloads named `playon_st-twin_V1_hero.png`, `playon_st-twin_V2_handle.png`, `playon_st-twin_V3_strap.png`, `playon_st-twin_V4_side.png`, `playon_st-twin_V5_in-hand.png`, and tell Claude. Note the model name shown on screen.
+So `AIS-01` is a **working base for edits only**. It is never a reference for a finished asset while it carries the hexagons or the generated text.
 
-### Set-up text (first message, with P1_b attached)
+### V2: three handle patterns, square, clean tube, blank woven label
 
-```text
-The attached image is the approved design of an original padel swing trainer. In this chat I will ask for five studio product photographs of it. In every image, keep the product exactly identical to the attached image: the same slim handle with eight bevelled sides and a plain matte black overgrip wrap, the same flared black butt cap and flat black wrist cord, the same single small burnt orange ring where the tube enters the handle, the same slim smooth matte black tube, the same flat black webbing strap and small black snap hook. Same proportions, same materials, same colours. Background in every image: seamless matte warm off-white, soft daylight from the left, gentle natural shadows, photorealistic. No text, letters, logos or labels anywhere, and nothing added to the product. Reply "Ready" and wait.
-```
+**How to run it:**
 
-### V1: hero
+1. Google AI Studio, newest image model, aspect ratio **1:1**.
+2. One new chat. Attach `AIS-01` only (never a competitor photo, never a ChatGPT image). Send the set-up text, then patterns A, B and C one at a time.
+3. Regenerate rather than edit a result more than once. At most two tries each.
+4. Save to Downloads as `playon_st-ais_v2_A.png`, `playon_st-ais_v2_B.png`, `playon_st-ais_v2_C.png`, and note the model name.
+
+**Set-up text (with AIS-01 attached):**
 
 ```text
-View 1, hero. A three-quarter studio view at table height. The handle lies in the foreground in sharp focus, showing its bevelled sides, overgrip wrap, butt cap with the wrist cord, and the orange ring. The tube curves away behind it in a relaxed loop to the strap and snap hook, softly in focus. Calm, generous space around the product. 1:1.
+The attached image is our product, an original padel swing trainer. I will ask for three new versions of it, each testing a different surface pattern on the handle. In every version keep the product's proportions and parts: the slim tapered handle with matte burnt orange caps at both ends, the single slim smooth matte black tube coming out of the top of the handle, and the flat black woven webbing strap with its clip. Change these things in every version:
+1. Square 1:1 overhead studio photograph on seamless matte warm off-white, soft daylight from the left, gentle shadows, photorealistic.
+2. Lay the product out cleanly: the handle on a gentle diagonal in the lower left, the tube leaving the top of the handle in one single smooth, wide arc across the frame with no loops, kinks or bunching, ending at the strap in the upper right.
+3. Remove all text from the strap. In its place, a blank rectangular woven label panel, black-on-black jacquard weave, slightly raised, with nothing written on it.
+4. The clip on the strap is a small matte black snap hook.
+5. The handle surface shows only the new pattern I describe, nothing else.
+No letters, words, logos or symbols anywhere. Reply "Ready" and wait.
 ```
 
-### V2: handle
+**Pattern A, perforated:**
 
 ```text
-View 2, handle close-up. A close-up of the handle alone, three-quarter view, filling most of the frame: the eight bevelled sides, the neat diagonal overlaps of the black overgrip, the orange ring and the tube entering the top, the butt cap and the wrist cord leaving it. Raking side light to show the texture of the wrap. 1:1.
+Pattern A. The handle is wrapped in smooth matte black with small round perforations in a neat, even grid, like the face of a padel racket. Everything else as set up.
 ```
 
-### V3: strap
+**Pattern B, fine ribs:**
 
 ```text
-View 3, strap and snap hook. A close-up of the far end only: the end of the black tube joining the flat black webbing strap, the sewn loop, the stitching and the small black snap hook, laid flat and seen from above. 1:1.
+Pattern B. The handle is wrapped in matte black with fine, closely spaced horizontal raised ribs running all the way around it. Everything else as set up.
 ```
 
-### V4: side
+**Pattern C, ember edge overgrip:**
 
 ```text
-View 4, side profile. The handle alone, lying flat, photographed exactly side-on at table height with no perspective, from the butt cap on the left to the orange ring and the first few centimetres of tube on the right, so its length and taper are clear. Wrist cord hanging relaxed below the butt cap. 1:1.
+Pattern C. The handle is wrapped in a plain matte black overgrip with neat diagonal overlaps, and a single hairline of burnt orange runs along the edge of each overlap, spiralling up the handle. Everything else as set up.
 ```
 
-### V5: in hand
+**Claude's notes on the choices:**
 
-```text
-View 5, in hand for scale. A relaxed adult hand holds the handle exactly as you would hold a padel racket, the wrist cord round the wrist, the tube running out of frame. Hand and wrist only, plain dark sleeve at the edge of frame, no logos. Same off-white background and light. Real skin texture, no strain. 1:1.
-```
+- **Patterns:** A echoes a padel racket face, an instant padel cue nobody else uses. B is clean and technical. C ties to the overgrips in the refill. None is a hexagon or a honeycomb.
+- **The snap hook** replaces the D-shaped clip, which is on the do-not-copy list. If the owner prefers a D-shaped clip, that is the owner's call to record in `docs/DECISIONS.md`, but it keeps the product closer to theirs.
+- **The woven logo:** the label is generated blank on purpose. Claude then places the real PLAYON wordmark from `truth/logos/` onto the chosen version with a woven, tonal texture, so the logo is real artwork, not generated.
 
 ### What Claude checks
 
-- **Identical to P1_b:** handle shape and bevels, wrap, butt cap, wrist cord, one ember ring, tube, strap and hook. Nothing added, nothing missing.
-- **Consistent across all five:** the same product in every view.
-- **Nothing from the "Do not copy" list** in `truth/competitors.md`, no text or logos.
-- **V5:** a padel grip, a real relaxed hand, no strain.
+- No hexagons, honeycomb or anything from the "Do not copy" list.
+- No generated letters or logos anywhere.
+- Square, one clean tube arc, all parts visible, the same proportions as AIS-01.
+- The pattern reads clearly and still looks like a grip you would want to hold.
 
-### After the set
+### After V2
 
-1. Claude saves and logs the five views and checks them.
-2. Claude tests where the P mark could sit on the handle, from the real logo file, for a yes.
-3. The owner approves the set. It is saved to `media/approved/references/swing-trainer/` and frozen as `swing-trainer-concept-v001`, recorded in `docs/DECISIONS.md` and `truth/products.json` (status `proposed`: a design choice, not a confirmed fact).
+1. The owner picks a pattern. Claude places the real wordmark on the label and logs everything.
+2. From the chosen version: the reference views (hero, handle close-up, strap and hook, side profile, in hand), then the freeze as `swing-trainer-concept-v001`.
+3. Then round 5, the set-up shots on court.
 
 ## Round 5: the set-up before the game
 
@@ -178,7 +182,7 @@ Run it after the reference set is frozen, in Google AI Studio (or whichever imag
 
 
 1. Open **one new chat** for all four shots, so the player, court and light stay the same.
-2. First message: attach the frozen reference views V1 and V2 (or P1_b if the set is not frozen yet) and nothing else. Paste the set-up text below. Wait for "Ready".
+2. First message: attach the frozen reference views (hero and handle close-up) and nothing else. Paste the set-up text below. Wait for "Ready".
 3. Send U1, U2, U3 and U4 one at a time. For U4, also attach your pose photo if you have one. Download each image at full size.
 4. Do not edit an image more than once. If a shot is wrong, regenerate it from its prompt instead; repeated edits make it worse.
 5. Save them into `media/raw/swing-trainer-design/` (or Downloads, and Claude will move them) named `playon_st-design_U1_anchor.png`, `playon_st-design_U2_step-back.png`, `playon_st-design_U3_wrist-cord.png`, `playon_st-design_U4_ready.png`.
