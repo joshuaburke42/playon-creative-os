@@ -1,6 +1,6 @@
 # Job: design the PLAYON swing trainer (ST-DESIGN)
 
-Version 7, 2 December 2026. Status: **master chosen (`AIS-MASTER-V4`); reference views to remake from it in Google AI Studio.** P1_b and all ChatGPT images are set aside. First job of Stage 2 for the Court Ready range. Replaces the Prime Kit design job (`truth/prime-kit-design.md`). Earlier versions, with the round 1 to 3 prompts, are in git history (commits `c0164e2`, `9507150` and `dbd1f8c`).
+Version 8, 2 December 2026. Status: **master chosen (`AIS-MASTER-V5-FLARE15`); views V2 to V5 to remake from it in Google AI Studio.** P1_b and all ChatGPT images are set aside. First job of Stage 2 for the Court Ready range. Replaces the Prime Kit design job (`truth/prime-kit-design.md`). Earlier versions, with the round 1 to 3 prompts, are in git history (commits `c0164e2`, `9507150` and `dbd1f8c`).
 
 ## Why this job exists
 
@@ -169,7 +169,7 @@ Pattern C. The handle is wrapped in a plain matte black overgrip with neat diago
 - **Show length with a coil.** Asking for a long straight tube broke it; a loose coil showed real length and kept one tube.
 - **Premium cues that worked:** machined, chamfered, faceted end caps; a strain-relief collar where the tube enters; a flat, smooth wrap.
 
-**The master, `AIS-MASTER-V4`:** `media/raw/swing-trainer-design/playon_st-ais_master-v4.jpg`. With the real woven wordmark placed by Claude: `media/working/swing-trainer/playon_st-ais_master-v4_logo-v011.png`.
+**The first master, `AIS-MASTER-V4`** (replaced the same day by `AIS-MASTER-V5-FLARE15`: all-black handle, thin black top band, slim PLAYON Ember butt cap, grip swelling about 15 percent into the butt; the swell was retouched by Claude after AI edits failed to hold the shape): `media/raw/swing-trainer-design/playon_st-ais_master-v4.jpg`. With the real woven wordmark placed by Claude: `media/working/swing-trainer/playon_st-ais_master-v4_logo-v011.png`.
 
 - Handle: smooth perforated black overgrip wrap; short, faceted, machined matte burnt orange caps at both ends; a small black collar where the tube enters. No wrist cord.
 - Tube: one long slim smooth matte black tube, laid in a loose coil, with exactly two ends.
@@ -180,26 +180,22 @@ The earlier views (`AIS-TWIN-V1` to `V5`) show the old plastic caps and are rema
 ### Remaking the reference views
 
 1. Google AI Studio, newest image model, aspect ratio **1:1**.
-2. One new chat. Attach `playon_st-ais_master-v4.jpg` (the clean master, **without** the logo, so the tool never redraws the wordmark) and nothing else.
-3. Send the set-up text, then the views one at a time. If a view drifts, regenerate it; edit at most once, for one change.
-4. Save to Downloads as `master-v4_V1_hero.jpg`, `master-v4_V2_handle.jpg`, `master-v4_V3_strap.jpg`, `master-v4_V4_side.jpg`, `master-v4_V5_in-hand.jpg`. Claude files, logs and checks them, and places the woven wordmark on any view where the label shows.
+2. One new chat. Attach `PLAYON_master_clean.png` (in Downloads; the same file as `media/working/swing-trainer/playon_st-ais_master-v5_flare15.png`: the clean master **without** the logo, so the tool never redraws the wordmark) and nothing else.
+3. Send the set-up text, then views V2 to V5 one at a time (V1, the hero, is the master itself). If a view drifts, regenerate it; edit at most once, for one change.
+4. Save to Downloads as `master-v4_V2_handle.jpg`, `master-v4_V3_strap.jpg`, `master-v4_V4_side.jpg`, `master-v4_V5_in-hand.jpg`. Claude files, logs and checks them, and places the woven wordmark on the strap view, where the label shows.
 
 **Set-up text (with the master attached):**
 
 ```text
-The attached image is the approved design of our padel swing trainer. I will ask for five studio photographs of it. In every image keep the product exactly as in the attached image: the smooth perforated black overgrip wrap; the short, faceted, machined matte burnt orange caps at both ends; the small black collar where the tube enters the top cap; one single long slim smooth matte black tube with exactly two ends (one in the handle's collar, one in the strap's ferrule); the long flat black webbing strap with its blank woven label; the oval black snap hook with a spring gate. No wrist cord. Same proportions: the handle is slightly narrower than the strap is wide. Background in every image: seamless matte warm off-white, soft directional daylight from the left, gentle shadows, photorealistic, premium sports equipment photography. No letters, words, logos or symbols anywhere. Reply "Ready" and wait.
+The attached image is the approved design of our padel swing trainer. I will ask for four studio photographs of it. In every image keep the product exactly as in the attached image: the smooth perforated black overgrip wrap; the grip swelling gently into the butt over its last third, like a padel racket; the slim, chamfered matte red-orange butt cap; the thin matte black band where the tube enters the top of the handle; one single long slim smooth matte black tube with exactly two ends (one in the top band, one in the strap's ferrule); the long flat black webbing strap with its blank woven label; the oval black snap hook with a spring gate. No wrist cord. Same proportions: the handle is slightly narrower than the strap is wide. Background in every image: seamless matte warm off-white, soft directional daylight from the left, gentle shadows, photorealistic, premium sports equipment photography. No letters, words, logos or symbols anywhere. Reply "Ready" and wait.
 ```
 
-**V1, hero:**
-
-```text
-View 1, hero. A closer three-quarter view at table height. The handle in the foreground in sharp focus, showing the faceted machined caps, the collar and the wrap. The tube sweeps away in a long graceful curve towards the back of the frame; the strap lies further back, softly in focus. Calm, generous space. 1:1.
-```
+**V1, hero:** the master with the woven wordmark, `media/working/swing-trainer/playon_st-ais_master-v5_flare15_logo.png`. Already approved by the owner; not regenerated. It is the hero image wherever the whole product is shown.
 
 **V2, handle close-up:**
 
 ```text
-View 2, handle close-up. The handle alone filling most of the frame, three-quarter view: the faceted machined caps with their chamfered edges, the perforated wrap, the collar and the first few centimetres of tube entering it. Raking side light to show the texture. 1:1.
+View 2, handle close-up. The handle alone filling most of the frame, three-quarter view: the swell into the slim chamfered red-orange butt cap, the perforated wrap, the thin black top band and the first few centimetres of tube entering it. Raking side light to show the texture. 1:1.
 ```
 
 **V3, strap close-up:**
@@ -211,13 +207,13 @@ View 3, strap close-up. The end of the tube going into the ferrule, the long fla
 **V4, side profile:**
 
 ```text
-View 4, side profile. The handle alone lying flat, photographed exactly side-on with no perspective, from the bottom cap on the left to the top cap, collar and first few centimetres of tube on the right, so its length, the caps and the proportions are clear. 1:1.
+View 4, side profile. The handle alone lying flat, photographed exactly side-on with no perspective, from the red-orange butt cap on the left to the thin black top band and first few centimetres of tube on the right, so its length, the caps and the proportions are clear. 1:1.
 ```
 
 **V5, in hand:**
 
 ```text
-View 5, in hand. A relaxed adult hand holds the handle as you would hold a padel racket, the faceted burnt orange bottom cap just below the little finger, the tube running out of frame from the top. Hand and wrist only, plain dark sleeve at the edge of frame, no logos. Same background and light. Real skin, no strain. 1:1.
+View 5, in hand. A relaxed adult hand holds the handle as you would hold a padel racket, the red-orange butt cap just below the little finger, the tube running out of frame from the top. Hand and wrist only, plain dark sleeve at the edge of frame, no logos. Same background and light. Real skin, no strain. 1:1.
 ```
 
 ### What Claude checks
@@ -229,7 +225,7 @@ View 5, in hand. A relaxed adult hand holds the handle as you would hold a padel
 
 ### After the views
 
-1. Claude files and logs them, and places the woven wordmark on the label where it shows (V1, V3).
+1. Claude files and logs them, and places the woven wordmark on the label in V3.
 2. The owner approves the set. It is saved to `media/approved/references/swing-trainer/` and frozen as `swing-trainer-concept-v001`.
 3. Round 5 (set-up shots) then uses the hero and strap views as references. Its U3 shot is rewritten without the wrist cord.
 
