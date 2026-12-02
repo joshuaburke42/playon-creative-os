@@ -1,6 +1,6 @@
 # Job: design the PLAYON swing trainer (ST-DESIGN)
 
-Version 8, 2 December 2026. Status: **master chosen (`AIS-MASTER-V5-FLARE15`); views V2 to V5 to remake from it in Google AI Studio.** P1_b and all ChatGPT images are set aside. First job of Stage 2 for the Court Ready range. Replaces the Prime Kit design job (`truth/prime-kit-design.md`). Earlier versions, with the round 1 to 3 prompts, are in git history (commits `c0164e2`, `9507150` and `dbd1f8c`).
+Version 9, 2 December 2026. Status: **frozen as `swing-trainer-concept-v001` (owner approval, 2 December 2026).** Next: round 5, the set-up shots on court. P1_b and all ChatGPT images are set aside. First job of Stage 2 for the Court Ready range. Replaces the Prime Kit design job (`truth/prime-kit-design.md`). Earlier versions, with the round 1 to 3 prompts, are in git history (commits `c0164e2`, `9507150` and `dbd1f8c`).
 
 ## Why this job exists
 
@@ -229,6 +229,21 @@ View 5, in hand. A relaxed adult hand holds the handle as you would hold a padel
 2. The owner approves the set. It is saved to `media/approved/references/swing-trainer/` and frozen as `swing-trainer-concept-v001`.
 3. Round 5 (set-up shots) then uses the hero and strap views as references. Its U3 shot is rewritten without the wrist cord.
 
+
+## Frozen: swing-trainer-concept-v001 (2 December 2026)
+
+Approved by the owner. Files in `media/approved/references/swing-trainer/`:
+
+| View | File | Notes |
+| --- | --- | --- |
+| V1 hero | `swing-trainer-concept-v001_V1_hero.png` (clean copy `_V1_hero_clean.png`) | Master v6 with the woven wordmark; snap hook enlarged about 35 percent |
+| V2 handle | `swing-trainer-concept-v001_V2_handle.png` | Swell added by retouch |
+| V3 strap | `swing-trainer-concept-v001_V3_strap.png` (clean copy `_V3_strap_clean.png`) | Larger snap hook, woven wordmark |
+| V4 side | `swing-trainer-concept-v001_V4_side.png` | Swell added by retouch |
+| V5 in hand | `swing-trainer-concept-v001_V5_in-hand.jpg` | As generated |
+
+**Rules from here:** attach the **clean** copies (hero, strap) to image tools, never the ones with the wordmark. The image tool drops the subtle swell and the larger hook, so check every new image for both and retouch where needed. The wordmark is always placed afterwards by Claude.
+
 ## Round 5: the set-up before the game
 
 **Why this shot set:** the owner found a short looping clip of a player crouching to clip an anchor to a fence. It appears to be the animation at the top of The Force Grip's home page, so it is a guide to the **type** of shot only: never attached to ChatGPT, never recreated frame for frame. What it teaches: the set-up moment is real, readable and needs no complex technique, which is what AI does well; the crop is hands, product and body, no face; the feel is documentary, low and textured; and one simple action loops well as a short clip.
@@ -239,7 +254,7 @@ View 5, in hand. A relaxed adult hand holds the handle as you would hold a padel
 | --- | --- | --- |
 | U1 Anchor | Hands loop the strap round a fence post and close the snap hook | Hands and forearms |
 | U2 Step back | Feet step back on the turf as the tube comes taut | Feet and lower legs |
-| U3 Wrist cord | The wrist cord slides on, the hand closes in a padel grip | Hand and wrist |
+| U3 Grip | The hand closes round the handle in a padel grip, the Ember butt cap below the little finger | Hand and wrist |
 | U4 Ready | Side-on, handle up, tube taut back to the post behind him | Body cropped at the shoulders, no face |
 
 U1 to U3 are what AI does well. U4 is the nearest to the bandeja and the most likely to need a pose photo; attach one if you have it. Each still could later become a 3 to 6 second clip.
@@ -252,7 +267,7 @@ Run it after the reference set is frozen, in Google AI Studio (or whichever imag
 
 
 1. Open **one new chat** for all four shots, so the player, court and light stay the same.
-2. First message: attach the frozen reference views (hero and strap close-up) and nothing else. Paste the set-up text below. Wait for "Ready".
+2. First message: attach the frozen clean hero and clean strap close-up (`swing-trainer-concept-v001_V1_hero_clean.png`, `_V3_strap_clean.png`) and nothing else. Paste the set-up text below. Wait for "Ready".
 3. Send U1, U2, U3 and U4 one at a time. For U4, also attach your pose photo if you have one. Download each image at full size.
 4. Do not edit an image more than once. If a shot is wrong, regenerate it from its prompt instead; repeated edits make it worse.
 5. Save them into `media/raw/swing-trainer-design/` (or Downloads, and Claude will move them) named `playon_st-design_U1_anchor.png`, `playon_st-design_U2_step-back.png`, `playon_st-design_U3_wrist-cord.png`, `playon_st-design_U4_ready.png`.
@@ -304,13 +319,12 @@ hand. Focus on the tube and his front foot, shallow depth of field. Cropped
 at the knees. 4:5.
 ```
 
-### U3: wrist cord
+### U3: grip
 
 ```text
-U3. A close-up of his right hand and wrist. He slides the flat black wrist
-cord over his wrist and closes his hand round the handle exactly as he would
-hold a padel racket. The burnt orange ring at the top of the handle catches
-the floodlight. The tube runs taut out of frame towards the fence. Real skin
+U3. A close-up of his right hand and wrist. He closes his hand round the
+handle exactly as he would hold a padel racket, the red-orange butt cap just
+below his little finger catching the floodlight. The tube runs taut out of frame towards the fence. Real skin
 texture, relaxed grip, no strain. 4:5.
 ```
 
