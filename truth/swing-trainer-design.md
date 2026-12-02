@@ -1,6 +1,6 @@
 # Job: design the PLAYON swing trainer (ST-DESIGN)
 
-Version 6, 1 December 2026. Status: **fresh start in Google AI Studio: V2 (three handle patterns) ready to run from AIS-01.** P1_b and all ChatGPT images are set aside. First job of Stage 2 for the Court Ready range. Replaces the Prime Kit design job (`truth/prime-kit-design.md`). Earlier versions, with the round 1 to 3 prompts, are in git history (commits `c0164e2`, `9507150` and `dbd1f8c`).
+Version 7, 2 December 2026. Status: **master chosen (`AIS-MASTER-V4`); reference views to remake from it in Google AI Studio.** P1_b and all ChatGPT images are set aside. First job of Stage 2 for the Court Ready range. Replaces the Prime Kit design job (`truth/prime-kit-design.md`). Earlier versions, with the round 1 to 3 prompts, are in git history (commits `c0164e2`, `9507150` and `dbd1f8c`).
 
 ## Why this job exists
 
@@ -159,6 +159,80 @@ Pattern C. The handle is wrapped in a plain matte black overgrip with neat diago
 2. From the chosen version: the reference views (hero, handle close-up, strap and hook, side profile, in hand), then the freeze as `swing-trainer-concept-v001`.
 3. Then round 5, the set-up shots on court.
 
+## The master and its reference views (2 December 2026)
+
+**How the master was reached.** Pattern A (perforated wrap) was chosen. Reference views were made from it, then the handle was upgraded and the layout reworked. What worked, for future jobs:
+
+- **Attach only images that are right.** The tool copies what it sees: an old image with a triangle ring brought the ring back every time. Leaving that image out and attaching a handle close-up plus a corrected strap close-up fixed it.
+- **One targeted edit at a time.** A single change (the clip, the top cap, the caps' length) worked. Several changes in one edit, or edits stacked on edits, broke things that were right (the tube doubled, the caps turned back to plastic, the strap shrank).
+- **Use comparisons the tool can see.** "Slightly narrower than the strap" worked better than measurements.
+- **Show length with a coil.** Asking for a long straight tube broke it; a loose coil showed real length and kept one tube.
+- **Premium cues that worked:** machined, chamfered, faceted end caps; a strain-relief collar where the tube enters; a flat, smooth wrap.
+
+**The master, `AIS-MASTER-V4`:** `media/raw/swing-trainer-design/playon_st-ais_master-v4.jpg`. With the real woven wordmark placed by Claude: `media/working/swing-trainer/playon_st-ais_master-v4_logo-v011.png`.
+
+- Handle: smooth perforated black overgrip wrap; short, faceted, machined matte burnt orange caps at both ends; a small black collar where the tube enters. No wrist cord.
+- Tube: one long slim smooth matte black tube, laid in a loose coil, with exactly two ends.
+- Strap: long flat black webbing with a woven label, a ferrule at the tube end and an oval snap hook with a spring gate at the other.
+
+The earlier views (`AIS-TWIN-V1` to `V5`) show the old plastic caps and are remade from this master.
+
+### Remaking the reference views
+
+1. Google AI Studio, newest image model, aspect ratio **1:1**.
+2. One new chat. Attach `playon_st-ais_master-v4.jpg` (the clean master, **without** the logo, so the tool never redraws the wordmark) and nothing else.
+3. Send the set-up text, then the views one at a time. If a view drifts, regenerate it; edit at most once, for one change.
+4. Save to Downloads as `master-v4_V1_hero.jpg`, `master-v4_V2_handle.jpg`, `master-v4_V3_strap.jpg`, `master-v4_V4_side.jpg`, `master-v4_V5_in-hand.jpg`. Claude files, logs and checks them, and places the woven wordmark on any view where the label shows.
+
+**Set-up text (with the master attached):**
+
+```text
+The attached image is the approved design of our padel swing trainer. I will ask for five studio photographs of it. In every image keep the product exactly as in the attached image: the smooth perforated black overgrip wrap; the short, faceted, machined matte burnt orange caps at both ends; the small black collar where the tube enters the top cap; one single long slim smooth matte black tube with exactly two ends (one in the handle's collar, one in the strap's ferrule); the long flat black webbing strap with its blank woven label; the oval black snap hook with a spring gate. No wrist cord. Same proportions: the handle is slightly narrower than the strap is wide. Background in every image: seamless matte warm off-white, soft directional daylight from the left, gentle shadows, photorealistic, premium sports equipment photography. No letters, words, logos or symbols anywhere. Reply "Ready" and wait.
+```
+
+**V1, hero:**
+
+```text
+View 1, hero. A closer three-quarter view at table height. The handle in the foreground in sharp focus, showing the faceted machined caps, the collar and the wrap. The tube sweeps away in a long graceful curve towards the back of the frame; the strap lies further back, softly in focus. Calm, generous space. 1:1.
+```
+
+**V2, handle close-up:**
+
+```text
+View 2, handle close-up. The handle alone filling most of the frame, three-quarter view: the faceted machined caps with their chamfered edges, the perforated wrap, the collar and the first few centimetres of tube entering it. Raking side light to show the texture. 1:1.
+```
+
+**V3, strap close-up:**
+
+```text
+View 3, strap close-up. The end of the tube going into the ferrule, the long flat strap with its blank woven label and stitching, and the oval snap hook, seen from above. 1:1.
+```
+
+**V4, side profile:**
+
+```text
+View 4, side profile. The handle alone lying flat, photographed exactly side-on with no perspective, from the bottom cap on the left to the top cap, collar and first few centimetres of tube on the right, so its length, the caps and the proportions are clear. 1:1.
+```
+
+**V5, in hand:**
+
+```text
+View 5, in hand. A relaxed adult hand holds the handle as you would hold a padel racket, the faceted burnt orange bottom cap just below the little finger, the tube running out of frame from the top. Hand and wrist only, plain dark sleeve at the edge of frame, no logos. Same background and light. Real skin, no strain. 1:1.
+```
+
+### What Claude checks
+
+- Every view matches the master: caps, collar, wrap, tube, strap, label and hook.
+- The same product in all five, with the same proportions.
+- Nothing from the "Do not copy" list in `truth/competitors.md`; no generated letters or logos.
+- V5: a padel hold, a real relaxed hand.
+
+### After the views
+
+1. Claude files and logs them, and places the woven wordmark on the label where it shows (V1, V3).
+2. The owner approves the set. It is saved to `media/approved/references/swing-trainer/` and frozen as `swing-trainer-concept-v001`.
+3. Round 5 (set-up shots) then uses the hero and strap views as references. Its U3 shot is rewritten without the wrist cord.
+
 ## Round 5: the set-up before the game
 
 **Why this shot set:** the owner found a short looping clip of a player crouching to clip an anchor to a fence. It appears to be the animation at the top of The Force Grip's home page, so it is a guide to the **type** of shot only: never attached to ChatGPT, never recreated frame for frame. What it teaches: the set-up moment is real, readable and needs no complex technique, which is what AI does well; the crop is hands, product and body, no face; the feel is documentary, low and textured; and one simple action loops well as a short clip.
@@ -182,7 +256,7 @@ Run it after the reference set is frozen, in Google AI Studio (or whichever imag
 
 
 1. Open **one new chat** for all four shots, so the player, court and light stay the same.
-2. First message: attach the frozen reference views (hero and handle close-up) and nothing else. Paste the set-up text below. Wait for "Ready".
+2. First message: attach the frozen reference views (hero and strap close-up) and nothing else. Paste the set-up text below. Wait for "Ready".
 3. Send U1, U2, U3 and U4 one at a time. For U4, also attach your pose photo if you have one. Download each image at full size.
 4. Do not edit an image more than once. If a shot is wrong, regenerate it from its prompt instead; repeated edits make it worse.
 5. Save them into `media/raw/swing-trainer-design/` (or Downloads, and Claude will move them) named `playon_st-design_U1_anchor.png`, `playon_st-design_U2_step-back.png`, `playon_st-design_U3_wrist-cord.png`, `playon_st-design_U4_ready.png`.

@@ -23,6 +23,7 @@ Each comes in black, white, stone and ember, on transparent or solid backgrounds
 ## Rules
 
 - Use the files as they are. Never redraw, recolour, stretch, add effects or generate the logo with an AI tool.
+- **Exception, on the product only (owner, 2 December 2026):** a logo shown on the product itself, such as the woven strap label, may be placed in perspective in a tonal thread colour with a fine weave texture, so it reads as woven. The shape stays exactly as in the file and it is still never generated. See `docs/DECISIONS.md`.
 - One logo per frame.
 - Choose the colour version for contrast with what is behind it: white or stone on dark photos, black on light.
 - The wordmark is 888 px wide. Fine for 1080 px social and for the website. It will look soft above roughly 900 px wide on screen (for example a full-width 4K end card). SVG versions would fix this; ask the designer if available.
