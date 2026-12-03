@@ -64,7 +64,7 @@ Free, so not in the budget: editing (CapCut or DaVinci Resolve), compositing (Ph
 
 | Decision | Needed for | Notes |
 | --- | --- | --- |
-| Swing trainer next steps | Stage 2 | Concept v001 is frozen. Next: round 5 set-up shots on court (U3 rewritten without the wrist cord), then ATH-01, then the bandeja with a pose photo |
+| Swing trainer next steps | Stage 2 | Concept v001 is frozen. Next: round 5 set-up shots on court (prompts rewritten for the frozen design, without the wrist cord: `campaigns/court-ready-launch/jobs/ST-R5-setup.md`), then ATH-01, then the bandeja with a pose photo |
 | Trainer details that change website copy | Freeze, and the site | One tube or three swappable resistance levels; a thin woven cover on the tube or a plain tube; padel-length or longer handle; keep the door anchor. Claude recommends three slim tubes, a thin cover, padel length with the wrist cord, and keeping the door anchor. Website copy (three sleeved tubes, swivel, padded fence clip) changes once decided |
 | Patent or registered design check | Before ordering stock | Whether The Force Grip holds a patent or registered design on this product type. Claude can run a first public search; a professional check before paying a manufacturer |
 | Fence clips allowed at clubs | Hero shot, FAQ, safety text | [CONFIRM CLUBS ALLOW FENCE CLIPS]. Until answered, the trainer on the fence is shown as a concept only |

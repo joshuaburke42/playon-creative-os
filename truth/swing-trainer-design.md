@@ -1,6 +1,6 @@
 # Job: design the PLAYON swing trainer (ST-DESIGN)
 
-Version 9, 2 December 2026. Status: **frozen as `swing-trainer-concept-v001` (owner approval, 2 December 2026).** Next: round 5, the set-up shots on court. P1_b and all ChatGPT images are set aside. First job of Stage 2 for the Court Ready range. Replaces the Prime Kit design job (`truth/prime-kit-design.md`). Earlier versions, with the round 1 to 3 prompts, are in git history (commits `c0164e2`, `9507150` and `dbd1f8c`).
+Version 10, 3 December 2026. Status: **frozen as `swing-trainer-concept-v001` (owner approval, 2 December 2026).** Next: round 5, the set-up shots on court (job `campaigns/court-ready-launch/jobs/ST-R5-setup.md`). P1_b and all ChatGPT images are set aside. First job of Stage 2 for the Court Ready range. Replaces the Prime Kit design job (`truth/prime-kit-design.md`). Earlier versions, with the round 1 to 3 prompts, are in git history (commits `c0164e2`, `9507150` and `dbd1f8c`).
 
 ## Why this job exists
 
@@ -248,7 +248,7 @@ Approved by the owner. Files in `media/approved/references/swing-trainer/`:
 
 **Why this shot set:** the owner found a short looping clip of a player crouching to clip an anchor to a fence. It appears to be the animation at the top of The Force Grip's home page, so it is a guide to the **type** of shot only: never attached to ChatGPT, never recreated frame for frame. What it teaches: the set-up moment is real, readable and needs no complex technique, which is what AI does well; the crop is hands, product and body, no face; the feel is documentary, low and textured; and one simple action loops well as a short clip.
 
-**How ours differs:** a padel court (black welded mesh on square posts, glass walls, blue turf), never chain-link or tennis. Colour, never black and white (their look): evening floodlight, slightly muted, the ember ring the one spark. Our product, from the step 1 image.
+**How ours differs:** a padel court (black welded mesh on square posts, glass walls, blue turf), never chain-link or tennis. Colour, never black and white (their look): evening floodlight, slightly muted, the red-orange butt cap the one spark. Our product, from the frozen `swing-trainer-concept-v001` views.
 
 | Shot | Moment | Who is in it |
 | --- | --- | --- |
@@ -261,92 +261,9 @@ U1 to U3 are what AI does well. U4 is the nearest to the bandeja and the most li
 
 All shots are concepts. The trainer on the fence is a concept until [CONFIRM CLUBS ALLOW FENCE CLIPS] is answered. The player is fictional, not ATH-01 and not a real person, and is never presented as a customer or coach.
 
-### How to run it
+### The job: `campaigns/court-ready-launch/jobs/ST-R5-setup.md`
 
-Run it after the reference set is frozen, in Google AI Studio (or whichever image tool is current in `docs/TOOLS.md`).
-
-
-1. Open **one new chat** for all four shots, so the player, court and light stay the same.
-2. First message: attach the frozen clean hero and clean strap close-up (`swing-trainer-concept-v001_V1_hero_clean.png`, `_V3_strap_clean.png`) and nothing else. Paste the set-up text below. Wait for "Ready".
-3. Send U1, U2, U3 and U4 one at a time. For U4, also attach your pose photo if you have one. Download each image at full size.
-4. Do not edit an image more than once. If a shot is wrong, regenerate it from its prompt instead; repeated edits make it worse.
-5. Save them into `media/raw/swing-trainer-design/` (or Downloads, and Claude will move them) named `playon_st-design_U1_anchor.png`, `playon_st-design_U2_step-back.png`, `playon_st-design_U3_wrist-cord.png`, `playon_st-design_U4_ready.png`.
-6. Tell Claude when they are there.
-
-Cost: see `docs/TOOLS.md`.
-
-### Set-up text (first message, with the step 1 image attached)
-
-```text
-The attached image is the exact product: an original padel swing trainer.
-Match it precisely in every image: plain matte black overgrip handle, one
-small burnt orange ring at the top of the handle, a flat black wrist cord,
-one slim smooth black tube, a flat black webbing strap with a small black
-snap hook. No pattern, no hexagons, no green, no text, no logos.
-In this chat we will make four photographs of one player setting it up at the
-side of a padel court before a game. Same player, same court and same evening
-light in every image.
-Court: black welded mesh panels on square black posts, glass walls, blue
-artificial turf, floodlights on at dusk. A padel court, not chain-link and not
-tennis.
-Player: a fit adult male recreational padel player in a plain dark training
-tee, plain dark shorts, plain dark socks and plain dark padel shoes. No logos
-anywhere. Never show his face.
-Style: documentary and editorial, low camera angles, fine film grain, slightly
-muted colour, the mesh fence used as texture. Colour, not black and white.
-No text, signs, logos or advertising boards anywhere.
-Reply "Ready" and wait.
-```
-
-### U1: anchor
-
-```text
-U1. A close, low-angle photograph from the side. He is bent down at the base
-of a square fence post, his hands looping the flat black strap round the post
-at about waist height and closing the snap hook onto the strap's loop. Hands
-and forearms in sharp focus. The slim black tube trails down from the strap
-onto the turf towards the camera. Glass wall and floodlights softly out of
-focus behind. 4:5.
-```
-
-### U2: step back
-
-```text
-U2. A photograph at turf level. His feet step backwards away from the fence
-post across the blue turf. The slim black tube rises from the strap on the
-post and is just coming taut, running up out of frame to the handle in his
-hand. Focus on the tube and his front foot, shallow depth of field. Cropped
-at the knees. 4:5.
-```
-
-### U3: grip
-
-```text
-U3. A close-up of his right hand and wrist. He closes his hand round the
-handle exactly as he would hold a padel racket, the red-orange butt cap just
-below his little finger catching the floodlight. The tube runs taut out of frame towards the fence. Real skin
-texture, relaxed grip, no strain. 4:5.
-```
-
-### U4: ready
-
-```text
-U4. A three-quarter view from behind his hitting shoulder, cropped at the
-shoulders so his face is not shown. He stands side-on to the net, handle held
-up beside and slightly in front of his head, elbow at about shoulder height,
-his other arm pointing up. The strap is on a fence post behind him at about
-head height, and the tube runs taut from the post to the handle, never across
-his face or body. If a pose photo is attached, match its body position
-exactly and take nothing else from it. Calm and balanced, no strain. 4:5.
-```
-
-### What Claude checks in each result
-
-- **The product:** matches the step 1 image. One ember ring, plain black handle, slim tube, strap and snap hook. Nothing from the "Do not copy" list in `truth/competitors.md`.
-- **The physics:** the tube runs from the strap to the handle, taut when it should be, never across the face or body.
-- **Padel:** welded mesh, glass and turf; a padel grip; no tennis or chain-link.
-- **The feel:** documentary, low, textured, in colour; the shot would make you stop scrolling.
-- **Honesty:** no faces, no text or logos, hands real and relaxed, nothing implying a real club or person.
+The prompts, how to run it and what Claude checks now live in that job file (version 1, 3 December 2026). They were rewritten for the frozen design: the perforated wrap with the swell, the slim red-orange butt cap, the thin black top band, the strap with a blank woven label and the oval snap hook, and no wrist cord. The clean hero and strap copies are attached in place of the step 1 image, and U3 is now the grip, saved as `playon_st-design_U3_grip.png`. The earlier round 5 prompts are in git history.
 
 ## Then the rest of the kit
 
